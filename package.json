@@ -35,6 +35,7 @@
     "setup": "./scripts/setup.sh",
     "worktree:bootstrap": "./scripts/worktree-bootstrap.sh",
     "dev": "bun run --filter @quackback/web dev",
+    "prebuild": "bun run --cwd packages/widget build",
     "build": "bun run --filter @quackback/web build",
     "lint": "oxlint",
     "test": "vitest",
