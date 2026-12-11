@@ -356,16 +356,16 @@ describe('platform mail for a workspace with a name (registry From installed)', 
     async (_name, send) => {
       await send('Acme Widgets')
       const from = sentFrom()
-      expect(from).not.toContain('Quackback Cloud')
+      expect(from).not.toContain('T-Ex LLM Cloud')
       expect(from).toBe(`Acme Widgets <${PLATFORM_ADDRESS}>`)
     }
   )
 
   it.each(Object.entries(aboutQuackbackSenders))(
-    '%s goes from the platform address named Quackback',
+    '%s goes from the platform address named T-Ex LLM',
     async (_name, send) => {
       await send('Acme Widgets')
-      expect(sentFrom()).toBe(`Quackback <${PLATFORM_ADDRESS}>`)
+      expect(sentFrom()).toBe(`T-Ex LLM <${PLATFORM_ADDRESS}>`)
     }
   )
 
@@ -522,10 +522,10 @@ describe('an install whose EMAIL_FROM is a bare address', () => {
 })
 
 describe('platformDisplayName', () => {
-  it('names mail about the product Quackback whatever the workspace', () => {
-    expect(platformDisplayName('OnboardingWelcomeEmail', 'Acme')).toBe('Quackback')
-    expect(platformDisplayName('SendingDomainAttentionEmail', undefined)).toBe('Quackback')
-    expect(platformDisplayName('DomainAttentionEmail', 'Acme')).toBe('Quackback')
+  it('names mail about the product T-Ex LLM whatever the workspace', () => {
+    expect(platformDisplayName('OnboardingWelcomeEmail', 'Acme')).toBe('T-Ex LLM')
+    expect(platformDisplayName('SendingDomainAttentionEmail', undefined)).toBe('T-Ex LLM')
+    expect(platformDisplayName('DomainAttentionEmail', 'Acme')).toBe('T-Ex LLM')
   })
 
   it('names everything else for the workspace, or nothing without one', () => {

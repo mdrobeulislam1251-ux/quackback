@@ -997,7 +997,7 @@ describe('removing a sending address', () => {
     )
   })
 
-  it('says email falls to the Quackback address when removing the default', async () => {
+  it('says email falls to the T-Ex LLM address when removing the default', async () => {
     renderSettings({
       addresses: [address('a1', 'hello@acme.com')],
       domains: [LIVE],

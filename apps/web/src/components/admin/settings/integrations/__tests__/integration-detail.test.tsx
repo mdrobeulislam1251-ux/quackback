@@ -116,7 +116,7 @@ describe('IntegrationDetail before connecting', () => {
   it('keeps the setup steps and uses the one-clause catalog description', () => {
     renderDetail()
     expect(
-      screen.getByText('Authorize Quackback to post messages to your Slack workspace.')
+      screen.getByText('Authorize T-Ex LLM to post messages to your Slack workspace.')
     ).toBeInTheDocument()
     expect(
       screen.getByText('Send feedback from Slack and get notified about changes.')
@@ -151,7 +151,7 @@ describe('IntegrationDetail once connected', () => {
     expect(screen.getByText('Health')).toBeInTheDocument()
     expect(screen.getByText('channel config')).toBeInTheDocument()
     expect(within(header(container)).getByRole('button', { name: 'Disconnect' })).toBeTruthy()
-    expect(screen.queryByText('Authorize Quackback')).toBeNull()
+    expect(screen.queryByText('Authorize T-Ex LLM')).toBeNull()
   })
 
   it('names the workspace in the description', () => {

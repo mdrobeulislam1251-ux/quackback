@@ -69,7 +69,7 @@ describe('widget Home loader: who fronts conversations', () => {
   })
 
   it('fronts the AI, as the workspace named it, when the server says it answers', async () => {
-    conversation.assistant = { name: 'Quackback AI', avatarUrl: null }
+    conversation.assistant = { name: 'T-Ex LLM', avatarUrl: null }
     expect(await loaderAssistant()).toEqual({ name: 'Ducky', avatarUrl: null })
   })
 })

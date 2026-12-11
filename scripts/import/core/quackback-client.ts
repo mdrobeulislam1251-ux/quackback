@@ -124,7 +124,7 @@ export class QuackbackClient {
 
       if (!response.ok) {
         const text = await response.text()
-        throw new Error(`Quackback API error ${response.status} on ${method} ${path}: ${text}`)
+        throw new Error(`T-Ex LLM API error ${response.status} on ${method} ${path}: ${text}`)
       }
 
       return (await response.json()) as T

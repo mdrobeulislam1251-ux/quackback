@@ -20,7 +20,7 @@ export const slackSetup: ProviderSetup = {
   steps: [
     {
       id: 'admin.integrationProviders.slack.setup.step1',
-      defaultMessage: 'Authorize Quackback to post messages to your Slack workspace.',
+      defaultMessage: 'Authorize T-Ex LLM to post messages to your Slack workspace.',
     },
     {
       id: 'admin.integrationProviders.slack.setup.step2',

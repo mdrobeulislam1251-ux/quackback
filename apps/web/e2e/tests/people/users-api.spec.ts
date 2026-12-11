@@ -686,7 +686,7 @@ test.describe('REST /api/v1/users', () => {
         const api = await keyed(key)
         const res = await api.get('/api/v1/users')
         expect(res.status()).toBe(401)
-        expect(res.headers()['www-authenticate']).toBe('Bearer realm="Quackback API"')
+        expect(res.headers()['www-authenticate']).toBe('Bearer realm="T-Ex LLM API"')
         expect((await res.json()).error.code).toBe('UNAUTHORIZED')
         await api.dispose()
       }

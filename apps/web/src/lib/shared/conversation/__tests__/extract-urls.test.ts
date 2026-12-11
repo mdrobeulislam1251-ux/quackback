@@ -42,7 +42,7 @@ describe('extractPreviewableUrls', () => {
     expect(result).toContain(EXTERNAL_3)
   })
 
-  it('excludes internal Quackback URLs', () => {
+  it('excludes internal T-Ex LLM URLs', () => {
     const result = extractPreviewableUrls(`visit ${INTERNAL_POST_URL} and ${EXTERNAL_1}`, null)
     expect(result).not.toContain(INTERNAL_POST_URL)
     expect(result).toContain(EXTERNAL_1)

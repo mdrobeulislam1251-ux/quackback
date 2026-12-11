@@ -684,7 +684,7 @@ test.describe('Scopes on the non-support resources', () => {
       const res = await oauth.get('/api/v1/posts?limit=1')
       const body = await expectJson(res, 401)
       expect(body.error).toEqual({ code: 'UNAUTHORIZED', message: UNAUTHORIZED_MESSAGE })
-      expect(res.headers()['www-authenticate']).toBe('Bearer realm="Quackback API"')
+      expect(res.headers()['www-authenticate']).toBe('Bearer realm="T-Ex LLM API"')
       const { key } = createKey({ creatorEmail: people.people.admin.email })
       const lower = await apiFor(playwright, baseURL, null, { authorization: `bearer   ${key}` })
       await expectJson(await lower.get('/api/v1/posts?limit=1'), 200)

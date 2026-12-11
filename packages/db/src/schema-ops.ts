@@ -278,7 +278,7 @@ export const MIN_VECTOR_VERSION = '0.5.0'
 export class MigrationPreflightError extends Error {
   constructor(readonly problems: readonly string[]) {
     super(
-      'The database is not ready for this version of Quackback; no migrations were applied.\n' +
+      'The database is not ready for this version of T-Ex LLM; no migrations were applied.\n' +
         problems.map((p) => `  - ${p}`).join('\n')
     )
     this.name = 'MigrationPreflightError'

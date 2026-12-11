@@ -311,12 +311,12 @@ function WorkspaceNameStep({
   useSetupTitle(
     ready
       ? intl.formatMessage(
-          { id: 'onboarding.title.ready', defaultMessage: '{name} is ready · Quackback' },
+          { id: 'onboarding.title.ready', defaultMessage: '{name} is ready · T-Ex LLM' },
           { name: ready.name }
         )
       : intl.formatMessage({
           id: 'onboarding.title.workspace',
-          defaultMessage: 'Name your workspace · Quackback',
+          defaultMessage: 'Name your workspace · T-Ex LLM',
         })
   )
 

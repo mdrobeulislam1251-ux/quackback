@@ -22,7 +22,7 @@ export const gitlabSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.gitlab.setup.step2',
       defaultMessage:
-        'Click <b>Connect GitLab</b> to authorize Quackback with your GitLab account. You will be sent to GitLab.com or your instance, depending on the URL you configured.',
+        'Click <b>Connect GitLab</b> to authorize T-Ex LLM with your GitLab account. You will be sent to GitLab.com or your instance, depending on the URL you configured.',
     },
     {
       id: 'admin.integrationProviders.gitlab.setup.step3',

@@ -1044,7 +1044,7 @@ test.describe('REST keys and refusals', () => {
         const res = await api.get('/api/v1/conversations')
         const body = await expectJson(res, 401)
         expect(body.error).toEqual({ code: 'UNAUTHORIZED', message: UNAUTHORIZED_MESSAGE })
-        expect(res.headers()['www-authenticate']).toBe('Bearer realm="Quackback API"')
+        expect(res.headers()['www-authenticate']).toBe('Bearer realm="T-Ex LLM API"')
         await api.dispose()
       }
     }

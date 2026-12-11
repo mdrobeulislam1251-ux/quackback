@@ -22,9 +22,7 @@ vi.mock('@/lib/server/functions/github-star-prompt', () => ({
   }),
   markStarPromptShownFn: vi.fn(async () => {
     hoisted.marks += 1
-    hoisted.visibleAtClaim.push(
-      document.body.textContent?.includes('Founder of Quackback') ?? false
-    )
+    hoisted.visibleAtClaim.push(document.body.textContent?.includes('Founder of T-Ex LLM') ?? false)
     if (hoisted.failMarks > 0) {
       hoisted.failMarks -= 1
       throw new Error('network')
@@ -82,13 +80,13 @@ describe('the GitHub star card', () => {
 
   it('stays hidden until something ships, then appears after a short pause', async () => {
     render(wrap(<GithubStarPromptGate />))
-    expect(screen.queryByText(/Founder of Quackback/)).toBeNull()
+    expect(screen.queryByText(/Founder of T-Ex LLM/)).toBeNull()
     expect(hoisted.reads).toBe(0)
     await shipAndWait(1000)
-    expect(screen.queryByText(/Founder of Quackback/)).toBeNull()
+    expect(screen.queryByText(/Founder of T-Ex LLM/)).toBeNull()
     await act(() => vi.advanceTimersByTimeAsync(1000))
     expect(screen.getByText('James')).toBeTruthy()
-    expect(screen.getByText(/Founder of Quackback/)).toBeTruthy()
+    expect(screen.getByText(/Founder of T-Ex LLM/)).toBeTruthy()
     const star = screen.getByRole('link', { name: /Star on GitHub/ })
     expect(star.getAttribute('href')).toBe('https://github.com/QuackbackIO/quackback')
     expect(star.textContent).toContain('341')
@@ -99,7 +97,7 @@ describe('the GitHub star card', () => {
     hoisted.state = { stage: null, stars: null }
     render(wrap(<GithubStarPromptGate />))
     await shipAndWait()
-    expect(screen.queryByText(/Founder of Quackback/)).toBeNull()
+    expect(screen.queryByText(/Founder of T-Ex LLM/)).toBeNull()
     expect(hoisted.marks).toBe(0)
   })
 
@@ -107,9 +105,9 @@ describe('the GitHub star card', () => {
     render(wrap(<GithubStarPromptGate />))
     await shipAndWait()
     fireEvent.click(screen.getByRole('button', { name: 'No thanks' }))
-    expect(screen.queryByText(/Founder of Quackback/)).toBeNull()
+    expect(screen.queryByText(/Founder of T-Ex LLM/)).toBeNull()
     await shipAndWait()
-    expect(screen.queryByText(/Founder of Quackback/)).toBeNull()
+    expect(screen.queryByText(/Founder of T-Ex LLM/)).toBeNull()
     expect(hoisted.marks).toBe(1)
   })
 
@@ -117,14 +115,14 @@ describe('the GitHub star card', () => {
     render(wrap(<GithubStarPromptGate />))
     await shipAndWait()
     fireEvent.keyDown(document, { key: 'Escape' })
-    expect(screen.queryByText(/Founder of Quackback/)).toBeNull()
+    expect(screen.queryByText(/Founder of T-Ex LLM/)).toBeNull()
   })
 
   it('closes when the star link is followed', async () => {
     render(wrap(<GithubStarPromptGate />))
     await shipAndWait()
     fireEvent.click(screen.getByRole('link', { name: /Star on GitHub/ }))
-    expect(screen.queryByText(/Founder of Quackback/)).toBeNull()
+    expect(screen.queryByText(/Founder of T-Ex LLM/)).toBeNull()
   })
 
   it('waits for an open dialog to close before appearing', async () => {
@@ -133,17 +131,17 @@ describe('the GitHub star card', () => {
     document.body.appendChild(dialog)
     render(wrap(<GithubStarPromptGate />))
     await shipAndWait(4000)
-    expect(screen.queryByText(/Founder of Quackback/)).toBeNull()
+    expect(screen.queryByText(/Founder of T-Ex LLM/)).toBeNull()
     dialog.remove()
     await act(() => vi.advanceTimersByTimeAsync(1000))
-    expect(screen.getByText(/Founder of Quackback/)).toBeTruthy()
+    expect(screen.getByText(/Founder of T-Ex LLM/)).toBeTruthy()
   })
 
   it('stays up when the claim request fails, since it has been seen', async () => {
     hoisted.failMarks = 1
     render(wrap(<GithubStarPromptGate />))
     await shipAndWait()
-    expect(screen.getByText(/Founder of Quackback/)).toBeTruthy()
+    expect(screen.getByText(/Founder of T-Ex LLM/)).toBeTruthy()
     expect(hoisted.marks).toBe(1)
   })
 
@@ -167,7 +165,7 @@ describe('the GitHub star card', () => {
     hoisted.claimed = false
     render(wrap(<GithubStarPromptGate />))
     await shipAndWait()
-    expect(screen.queryByText(/Founder of Quackback/)).toBeNull()
+    expect(screen.queryByText(/Founder of T-Ex LLM/)).toBeNull()
     await shipAndWait()
     expect(hoisted.marks).toBe(1)
   })
@@ -192,7 +190,7 @@ describe('the GitHub star row on Home', () => {
     hoisted.state = { stage: 'card', stars: 341 }
     render(wrap(<HomeGithubStarPrompt />))
     await act(async () => {})
-    expect(screen.queryByText(/Founder of Quackback/)).toBeNull()
+    expect(screen.queryByText(/Founder of T-Ex LLM/)).toBeNull()
     expect(hoisted.marks).toBe(0)
   })
 
@@ -200,12 +198,12 @@ describe('the GitHub star row on Home', () => {
     hoisted.state = { stage: 'home', stars: 341 }
     hoisted.visibleAtClaim = []
     render(wrap(<HomeGithubStarPrompt />))
-    expect(await screen.findByText(/Founder of Quackback/)).toBeTruthy()
+    expect(await screen.findByText(/Founder of T-Ex LLM/)).toBeTruthy()
     // The claim runs in an effect after the row is on screen.
     await waitFor(() => expect(hoisted.marks).toBe(1))
     expect(hoisted.visibleAtClaim).toEqual([true])
     fireEvent.click(screen.getByRole('button', { name: 'No thanks' }))
-    expect(screen.queryByText(/Founder of Quackback/)).toBeNull()
+    expect(screen.queryByText(/Founder of T-Ex LLM/)).toBeNull()
   })
 
   it('hides again on Home when another tab already showed it', async () => {
@@ -214,14 +212,14 @@ describe('the GitHub star row on Home', () => {
     render(wrap(<HomeGithubStarPrompt />))
     await waitFor(() => expect(hoisted.marks).toBe(1))
     await act(async () => {})
-    expect(screen.queryByText(/Founder of Quackback/)).toBeNull()
+    expect(screen.queryByText(/Founder of T-Ex LLM/)).toBeNull()
   })
 
   it('does not come back when Home is opened again in the same visit', async () => {
     hoisted.state = { stage: 'home', stars: 341 }
     const client = new QueryClient({ defaultOptions: { queries: { retry: false } } })
     const first = render(wrap(<HomeGithubStarPrompt />, client))
-    expect(await screen.findByText(/Founder of Quackback/)).toBeTruthy()
+    expect(await screen.findByText(/Founder of T-Ex LLM/)).toBeTruthy()
     // The row is on screen before its claim settles; leave once it has, as a visit does.
     await waitFor(() =>
       expect(client.getQueryData(['github-star-prompt'])).toEqual({ stage: null, stars: null })
@@ -229,7 +227,7 @@ describe('the GitHub star row on Home', () => {
     first.unmount()
     render(wrap(<HomeGithubStarPrompt />, client))
     await act(async () => {})
-    expect(screen.queryByText(/Founder of Quackback/)).toBeNull()
+    expect(screen.queryByText(/Founder of T-Ex LLM/)).toBeNull()
     expect(hoisted.marks).toBe(1)
   })
 })

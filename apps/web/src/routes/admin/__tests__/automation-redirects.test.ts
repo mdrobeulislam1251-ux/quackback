@@ -65,7 +65,7 @@ describe('retired /admin/automation URLs', () => {
     expect((await thrownBy('../automation.$', visit('agent/extra'))).isNotFound).toBe(true)
   })
 
-  it('keeps the query string of the pages that did not move into Quackback AI', async () => {
+  it('keeps the query string of the pages that did not move into T-Ex LLM', async () => {
     expect((await redirectOf('../automation.workflows', at('?tab=guidance'))).href).toBe(
       '/admin/settings/workflows?tab=guidance'
     )
@@ -152,7 +152,7 @@ describe('retired AI settings URLs', () => {
   })
 })
 
-describe('the Quackback AI hub', () => {
+describe('the T-Ex LLM hub', () => {
   it('opens Setup, the first tab, which every tab shares its gate with', async () => {
     expect((await redirectOf('../settings.$', visit('ai'))).href).toBe('/admin/settings/ai/setup')
     // An old ?tab= link opens that tab.

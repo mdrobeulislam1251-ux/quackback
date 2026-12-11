@@ -1,6 +1,6 @@
 // A literal rather than ASSISTANT_PRODUCT_NAME: the assistant config module
 // carries zod, which would ride into every chunk that renders the widget.
-const DEFAULT_ASSISTANT_NAME = 'Quackback AI'
+const DEFAULT_ASSISTANT_NAME = 'T-Ex LLM'
 
 export interface WidgetAssistantIdentity {
   name: string

@@ -22,7 +22,7 @@ export function buildSecurityTxt(now: Date): string {
   const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())
   const expires = new Date(today + SECURITY_TXT_VALID_DAYS * DAY_MS)
   return [
-    '# Report security problems in the Quackback software here.',
+    '# Report security problems in the T-Ex LLM software here.',
     `Contact: mailto:${CONTACT_EMAIL}`,
     `Contact: ${REPOSITORY_URL}/security/advisories/new`,
     `Expires: ${expires.toISOString()}`,

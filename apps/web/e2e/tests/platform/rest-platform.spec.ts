@@ -150,7 +150,7 @@ test(
     const specRequest = page.waitForRequest((r) => r.url().includes('/api/v1/openapi/json'))
     const res = await page.goto('/api/v1/docs')
     expect(res?.status()).toBe(200)
-    await expect(page).toHaveTitle('API Reference | Quackback')
+    await expect(page).toHaveTitle('API Reference | T-Ex LLM')
     await specRequest
     await expect(page.locator('.swagger-ui .opblock').first()).toBeVisible({ timeout: 20_000 })
   }

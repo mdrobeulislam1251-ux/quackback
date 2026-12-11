@@ -1,6 +1,6 @@
 /**
  * Account mail to a workspace's own users names the workspace, not the product,
- * in the subject and the inbox preview. "Quackback" is only the fallback for an
+ * in the subject and the inbox preview. "T-Ex LLM" is only the fallback for an
  * install with no workspace name.
  */
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
@@ -59,15 +59,15 @@ describe('password reset', () => {
     })
     expect(sent().subject).toBe('Reset your Acme Widgets password')
     expect(sent().html).toContain('Reset your Acme Widgets password')
-    expect(sent().html).not.toContain('Reset your Quackback password')
+    expect(sent().html).not.toContain('Reset your T-Ex LLM password')
   })
 
-  it('falls back to Quackback with no workspace name', async () => {
+  it('falls back to T-Ex LLM with no workspace name', async () => {
     await email.sendPasswordResetEmail({
       to: sealedTo('person@example.test'),
       resetLink: 'https://acme.test/reset?token=t',
     })
-    expect(sent().subject).toBe('Reset your Quackback password')
+    expect(sent().subject).toBe('Reset your T-Ex LLM password')
   })
 })
 
@@ -80,8 +80,8 @@ describe('sign-in refused', () => {
     expect(sent().subject).toBe('About your Acme Widgets sign-in request')
   })
 
-  it('falls back to Quackback with no workspace name', async () => {
+  it('falls back to T-Ex LLM with no workspace name', async () => {
     await email.sendSignupNotAllowedEmail({ to: 'person@example.test' as ContactEmail })
-    expect(sent().subject).toBe('About your Quackback sign-in request')
+    expect(sent().subject).toBe('About your T-Ex LLM sign-in request')
   })
 })

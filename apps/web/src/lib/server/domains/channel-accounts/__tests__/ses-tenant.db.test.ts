@@ -170,7 +170,7 @@ describe.skipIf(!fixture.available)('ses tenants (real DB, rolled back)', () => 
     vi.stubEnv('EMAIL_SES_CONFIGURATION_SET', 'quackback')
     vi.stubEnv('QUACKBACK_INSTANCE_ID', 'inst_example1')
     vi.stubEnv('QUACKBACK_TENANCY', '')
-    vi.stubEnv('EMAIL_FROM', 'Quackback <notifications@platform.test>')
+    vi.stubEnv('EMAIL_FROM', 'T-Ex LLM <notifications@platform.test>')
     tenants.clear()
     identities.clear()
     failAssociate.clear()

@@ -1,5 +1,5 @@
 /**
- * Whether a site's robots.txt lets Quackback's reader visit a page. The group
+ * Whether a site's robots.txt lets T-Ex LLM's reader visit a page. The group
  * naming the reader applies, else the one for every agent; within it the
  * longest matching rule wins and Allow wins a tie, as crawlers read it.
  */

@@ -58,8 +58,7 @@ export function oauthErrorMessage(
       return intl.formatMessage(
         {
           id: 'admin.integrations.oauthError.elsewhere',
-          defaultMessage:
-            'This {name} account is already connected to another Quackback workspace.',
+          defaultMessage: 'This {name} account is already connected to another T-Ex LLM workspace.',
         },
         { name: displayName }
       )

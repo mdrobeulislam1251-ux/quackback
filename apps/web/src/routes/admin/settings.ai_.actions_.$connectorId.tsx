@@ -317,7 +317,7 @@ function ConnectorDetailPage() {
         description={intl.formatMessage({
           id: 'admin.automation.connector.disconnectDescription',
           defaultMessage:
-            'Quackback AI will stop calling its tools. Existing approval cards fail closed.',
+            'T-Ex LLM will stop calling its tools. Existing approval cards fail closed.',
         })}
         confirmLabel={intl.formatMessage({
           id: 'admin.automation.connector.disconnect',

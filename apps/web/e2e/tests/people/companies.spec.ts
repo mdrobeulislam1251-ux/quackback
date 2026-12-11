@@ -541,7 +541,7 @@ test.describe('companies over REST', () => {
       const anon = await apiFor(playwright, supportEnv().baseUrl, null)
       const res = await anon.get('/api/v1/companies')
       expect(res.status()).toBe(401)
-      expect(res.headers()['www-authenticate']).toBe('Bearer realm="Quackback API"')
+      expect(res.headers()['www-authenticate']).toBe('Bearer realm="T-Ex LLM API"')
       await anon.dispose()
     }
   )

@@ -151,7 +151,7 @@ describe('the languages settings area', () => {
     const result = await change({
       extraLanguages: ['de'],
       pageLabels: [DE_LABELS],
-      glossary: ['Quackback'],
+      glossary: ['T-Ex LLM'],
       autoTranslate: true,
     })
     expect(result.status).toBe('applied')
@@ -159,7 +159,7 @@ describe('the languages settings area', () => {
     expect(read.value).toMatchObject({
       extraLanguages: ['de'],
       pageLabels: [DE_LABELS],
-      glossary: ['Quackback'],
+      glossary: ['T-Ex LLM'],
       autoTranslate: true,
     })
     if (result.status !== 'applied') return

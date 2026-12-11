@@ -26,7 +26,7 @@ export const salesforceSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.salesforce.setup.step2',
       defaultMessage:
-        'Click <b>Connect Salesforce</b> to authorize Quackback with your Salesforce org.',
+        'Click <b>Connect Salesforce</b> to authorize T-Ex LLM with your Salesforce org.',
     },
     SETUP_WORDS.lookupByEmail,
   ],

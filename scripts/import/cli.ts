@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 /**
- * Quackback Data Import CLI
+ * T-Ex LLM Data Import CLI
  *
  * Import posts, comments, votes, and notes from CSV files into Quackback via
  * the REST API — no direct database access needed.
@@ -48,9 +48,9 @@ interface CliArgs {
 
 function printUsage(): void {
   console.log(`
-Quackback Data Import CLI
+T-Ex LLM Data Import CLI
 
-Imports CSV data via the Quackback REST API — no direct database access
+Imports CSV data via the T-Ex LLM REST API — no direct database access
 needed. To migrate from another tool (Canny, UserVoice, ...), export your
 data there and map it onto the intermediate CSV columns.
 
@@ -298,7 +298,7 @@ async function runIntermediateImport(args: CliArgs): Promise<void> {
     console.log('\n⚠️  DRY RUN MODE - No data will be inserted\n')
   }
 
-  console.log(`\n🚀 Importing via Quackback API: ${url}`)
+  console.log(`\n🚀 Importing via T-Ex LLM API: ${url}`)
 
   try {
     const result = await runApiImport({

@@ -47,7 +47,7 @@ function defaultName(senderType: MessageSenderType, isAssistant: boolean): strin
   return 'Agent'
 }
 
-/** "Jane (agent)", "Quackback AI (assistant)", "Jane (agent) · internal note", "System". */
+/** "Jane (agent)", "T-Ex LLM (assistant)", "Jane (agent) · internal note", "System". */
 function speaker(m: TranscriptMessage): string {
   if (m.senderType === 'system') return 'System'
   const roleLabel = m.senderType === 'visitor' ? 'visitor' : m.isAssistant ? 'assistant' : 'agent'

@@ -377,7 +377,7 @@ describe('classifyConversationAttributes: happy path', () => {
 
     const content = String(mockInsertValues.mock.calls[0][0].content)
     const [header, ...rest] = content.split('\n')
-    expect(header).toBe('Quackback AI classified this conversation:')
+    expect(header).toBe('T-Ex LLM classified this conversation:')
     expect(rest.join('\n')).toContain('Issue type')
   })
 

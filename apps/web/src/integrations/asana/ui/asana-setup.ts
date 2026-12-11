@@ -22,7 +22,7 @@ export const asanaSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.asana.setup.step1',
       defaultMessage:
-        'Click <b>Connect Asana</b> to authorize Quackback to create tasks in your Asana workspace.',
+        'Click <b>Connect Asana</b> to authorize T-Ex LLM to create tasks in your Asana workspace.',
     },
     {
       id: 'admin.integrationProviders.asana.setup.step2',

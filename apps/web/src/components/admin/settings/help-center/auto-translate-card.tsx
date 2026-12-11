@@ -188,7 +188,7 @@ export function AutoTranslateCard({
             rows={4}
             placeholder={intl.formatMessage({
               id: 'admin.settings.channels.helpCenterTranslate.neverTranslatePlaceholder',
-              defaultMessage: 'Quackback\nAPI\nwebhook',
+              defaultMessage: 'T-Ex LLM\nAPI\nwebhook',
             })}
             aria-invalid={termsError ? true : undefined}
           />

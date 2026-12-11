@@ -106,10 +106,10 @@ export function generateOpenAPISpec(): ReturnType<typeof createDocument> {
   return createDocument({
     openapi: '3.1.0',
     info: {
-      title: 'Quackback API',
+      title: 'T-Ex LLM API',
       version: '1.0.0',
       description: `
-Quackback Public REST API for managing feedback, posts, boards, and more.
+T-Ex LLM Public REST API for managing feedback, posts, boards, and more.
 
 ## Authentication
 
@@ -143,7 +143,7 @@ All resource IDs use TypeID format: \`{type}_{base32_uuid}\`
 Example: \`post_01h455vb4pex5vsknk084sn02q\`
 `.trim(),
       contact: {
-        name: 'Quackback Support',
+        name: 'T-Ex LLM Support',
         url: 'https://github.com/quackback/quackback',
       },
       license: {
@@ -187,7 +187,7 @@ Example: \`post_01h455vb4pex5vsknk084sn02q\`
       {
         name: 'AI Knowledge',
         description:
-          'Manage the documents and snippets Quackback AI answers from, and which assistants use each',
+          'Manage the documents and snippets T-Ex LLM answers from, and which assistants use each',
       },
       {
         name: 'Status',

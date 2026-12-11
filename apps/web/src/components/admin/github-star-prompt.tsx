@@ -30,7 +30,7 @@ function Byline({ size }: { size: 'card' | 'row' }) {
       <div className="flex min-w-0 flex-col leading-tight">
         <span className="text-sm font-medium">James</span>
         <span className="text-xs text-muted-foreground">
-          <FormattedMessage id="admin.starPrompt.founder" defaultMessage="Founder of Quackback" />
+          <FormattedMessage id="admin.starPrompt.founder" defaultMessage="Founder of T-Ex LLM" />
         </span>
       </div>
     </div>
@@ -193,7 +193,7 @@ export function GithubStarPromptCard() {
       <p className="text-sm leading-relaxed">
         <FormattedMessage
           id="admin.starPrompt.body"
-          defaultMessage="Thanks for using Quackback. A star on GitHub helps other teams find it, and it only takes a click."
+          defaultMessage="Thanks for using T-Ex LLM. A star on GitHub helps other teams find it, and it only takes a click."
         />
       </p>
       <div className="flex flex-wrap items-center gap-2">
@@ -248,7 +248,7 @@ export function HomeGithubStarPrompt() {
         <p id="home-star-prompt" className="text-sm">
           <FormattedMessage
             id="admin.starPrompt.homeBody"
-            defaultMessage="Thanks for using Quackback. A star on GitHub helps other teams find it."
+            defaultMessage="Thanks for using T-Ex LLM. A star on GitHub helps other teams find it."
           />
         </p>
       </div>

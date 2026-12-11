@@ -51,7 +51,7 @@ describe('who fronts the visitor thread', () => {
     isAssistantConfigured.mockReturnValue(true)
     await seedRespondingAgent()
     expect((await runGetMyConversation(null, {})).assistant).toEqual({
-      name: 'Quackback AI',
+      name: 'T-Ex LLM',
       avatarUrl: null,
     })
   })

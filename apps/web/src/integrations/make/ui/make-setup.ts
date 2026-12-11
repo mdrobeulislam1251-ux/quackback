@@ -10,7 +10,7 @@ export const makeSetup: ProviderSetup = {
   },
   summary: {
     id: 'admin.integrationProviders.make.setup.summary',
-    defaultMessage: 'Connect Quackback to Make (formerly Integromat) automation scenarios.',
+    defaultMessage: 'Connect T-Ex LLM to Make (formerly Integromat) automation scenarios.',
   },
   steps: [
     {
@@ -21,7 +21,7 @@ export const makeSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.make.setup.step2',
       defaultMessage:
-        'Copy the webhook URL and paste it below, then click <b>Save</b>. Quackback will send a test payload.',
+        'Copy the webhook URL and paste it below, then click <b>Save</b>. T-Ex LLM will send a test payload.',
     },
     {
       id: 'admin.integrationProviders.make.setup.step3',

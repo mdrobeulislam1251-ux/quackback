@@ -29,7 +29,12 @@ vi.mock('@quackback/logger', async (importOriginal) => {
 
 vi.mock('@aws-sdk/client-sesv2', async (importOriginal) => {
   const actual = await importOriginal<typeof import('@aws-sdk/client-sesv2')>()
-  return { ...actual, SESv2Client: class { send = sdkSend } }
+  return {
+    ...actual,
+    SESv2Client: class {
+      send = sdkSend
+    },
+  }
 })
 
 const ENV = {
@@ -37,7 +42,7 @@ const ENV = {
   EMAIL_SES_SECRET_ACCESS_KEY: 'secret',
   EMAIL_SES_REGION: 'eu-west-2',
   EMAIL_SES_CONFIGURATION_SET: 'quackback',
-  EMAIL_FROM: 'Quackback <noreply@platform.test>',
+  EMAIL_FROM: 'T-Ex LLM <noreply@platform.test>',
 }
 
 function sesError(name: string, message: string, status = 400) {
@@ -215,9 +220,7 @@ describe('dispatch asks the app for a tenant', () => {
     }
     try {
       await raw()
-      expect((sdkSend.mock.calls[0][0] as SendEmailCommand).input).not.toHaveProperty(
-        'TenantName'
-      )
+      expect((sdkSend.mock.calls[0][0] as SendEmailCommand).input).not.toHaveProperty('TenantName')
     } finally {
       hooks.tenantFor = async (ctx) => {
         asked.push(ctx)

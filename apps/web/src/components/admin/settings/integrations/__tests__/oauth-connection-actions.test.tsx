@@ -132,7 +132,7 @@ describe('oauthErrorMessage', () => {
     ['credentials_not_configured', 'Add the GitHub app credentials before connecting.'],
     [
       'already_connected_elsewhere',
-      'This GitHub account is already connected to another Quackback workspace.',
+      'This GitHub account is already connected to another T-Ex LLM workspace.',
     ],
     ['exchange_failed', "The connection to GitHub didn't finish. Try connecting again."],
     [undefined, "The connection to GitHub didn't finish. Try connecting again."],

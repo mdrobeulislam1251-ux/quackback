@@ -173,7 +173,7 @@ describe.skipIf(!fixture.available)('re-keying a squatted identity (real DB, rol
   beforeEach(async () => {
     await fixture.begin()
     vi.stubEnv('EMAIL_SES_REGION', REGION)
-    vi.stubEnv('EMAIL_FROM', 'Quackback <notifications@mail.platform.test>')
+    vi.stubEnv('EMAIL_FROM', 'T-Ex LLM <notifications@mail.platform.test>')
     vi.stubEnv('EMAIL_INBOUND_DOMAIN', 'mail.platform.test')
     logged.length = 0
     provider.identities.clear()

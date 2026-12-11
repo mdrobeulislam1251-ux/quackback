@@ -18,7 +18,7 @@
 import { emailVoice } from './mail-class'
 
 /** The product's own name, on mail that is about the product. */
-export const QUACKBACK_DISPLAY_NAME = 'Quackback'
+export const QUACKBACK_DISPLAY_NAME = 'T-Ex LLM'
 
 /**
  * The name for a platform-address send of `emailType`. Whose voice a type

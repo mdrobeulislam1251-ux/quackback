@@ -67,7 +67,7 @@ const translated = doc(
 
 const check = (result: TiptapContent, title = 'Installieren', protectedTerms?: string[]) =>
   checkTranslation({
-    source: { title: 'Install Quackback', body: source },
+    source: { title: 'Install T-Ex LLM', body: source },
     result: { title, body: result },
     protectedTerms,
   })
@@ -116,10 +116,10 @@ describe('checkTranslation', () => {
   })
 
   it('finds a never-translate word that went missing', () => {
-    expect(check(translated, 'Installieren', ['Quackback']).problems).toEqual([
-      { code: 'term_changed', detail: 'Quackback' },
+    expect(check(translated, 'Installieren', ['T-Ex LLM']).problems).toEqual([
+      { code: 'term_changed', detail: 'T-Ex LLM' },
     ])
-    expect(check(translated, 'Quackback installieren', ['Quackback']).ok).toBe(true)
+    expect(check(translated, 'T-Ex LLM installieren', ['T-Ex LLM']).ok).toBe(true)
   })
 })
 

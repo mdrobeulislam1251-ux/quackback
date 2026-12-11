@@ -1,12 +1,12 @@
 {
   "display_information": {
-    "name": "Quackback",
-    "description": "Ask about feedback, support and help-center knowledge. Mention @Quackback in any channel.",
-    "long_description": "Quackback's AI assistant for your team. Mention @Quackback in a thread or DM it to search feedback, summarise what customers are asking for, look up support conversations and tickets, and capture new feedback or tickets with a teammate's approval."
+    "name": "T-Ex LLM",
+    "description": "Ask about feedback, support and help-center knowledge. Mention @T-Ex LLM in any channel.",
+    "long_description": "T-Ex LLM's AI assistant for your team. Mention @T-Ex LLM in a thread or DM it to search feedback, summarise what customers are asking for, look up support conversations and tickets, and capture new feedback or tickets with a teammate's approval."
   },
   "features": {
     "bot_user": {
-      "display_name": "Quackback",
+      "display_name": "T-Ex LLM",
       "always_online": true
     },
     "app_home": {
@@ -14,20 +14,20 @@
       "messages_tab_read_only_enabled": false
     },
     "agent_view": {
-      "agent_description": "Answers questions about your Quackback workspace: feedback, support conversations, tickets, help center and changelog."
+      "agent_description": "Answers questions about your T-Ex LLM workspace: feedback, support conversations, tickets, help center and changelog."
     },
     "slash_commands": [
       {
         "command": "/quackback",
         "url": "https://YOUR_HOST/api/integrations/slack/hooks/commands",
-        "description": "Ask Quackback or capture feedback",
+        "description": "Ask T-Ex LLM or capture feedback",
         "usage_hint": "what are the top requests this month?",
         "should_escape": false
       }
     ],
     "shortcuts": [
       {
-        "name": "Send to Quackback",
+        "name": "Send to T-Ex LLM",
         "type": "message",
         "callback_id": "send_to_quackback",
         "description": "Capture this message as feedback"

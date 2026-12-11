@@ -949,7 +949,7 @@ async function createAuth() {
       // No UI yet — surfaced in user profile + sign-in challenge in
       // subsequent tasks.
       twoFactor({
-        issuer: 'Quackback',
+        issuer: 'T-Ex LLM',
         totpOptions: {
           period: 30,
           digits: 6,

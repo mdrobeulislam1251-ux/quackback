@@ -63,7 +63,7 @@ function skillIssueText(intl: IntlShape, field: PropertyKey | undefined): string
 }
 
 export const Route = createFileRoute('/admin/settings/ai_/skills')({
-  head: adminPageHead('Quackback AI skills'),
+  head: adminPageHead('T-Ex LLM skills'),
   beforeLoad: ({ context }) => {
     assertSettingsPageAccess(context.permissions, '/admin/settings/ai/skills')
   },

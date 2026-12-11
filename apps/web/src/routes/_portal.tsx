@@ -299,7 +299,7 @@ export const Route = createFileRoute('/_portal')({
       }
     }
 
-    const workspaceName = loaderData?.workspaceName ?? 'Quackback'
+    const workspaceName = loaderData?.workspaceName ?? 'T-Ex LLM'
     const description = `Share feedback, vote on feature requests, and track the ${workspaceName} roadmap.`
     // Social share image: workspace logo, then the bundled default.
     const ogImageUrl = resolvePortalOgImageUrl(loaderData?.brandingData, loaderData?.baseUrl)

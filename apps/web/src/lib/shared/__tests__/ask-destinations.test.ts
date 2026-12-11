@@ -60,7 +60,7 @@ describe('Ask destinations', () => {
     expect(paths).toContain('/admin/settings/widget/install')
   })
   it.each(['training', 'knowledge', 'guidance', 'snippets', 'q&a', 'documents', 'websites'])(
-    'finds Quackback AI training by %s, the words of the tabs it replaced included',
+    'finds T-Ex LLM training by %s, the words of the tabs it replaced included',
     (word) => {
       expect(searchAskDestinations(word, options).map((item) => item.href)).toContain(
         '/admin/settings/ai/training'
@@ -72,7 +72,7 @@ describe('Ask destinations', () => {
       (item) => item.href === '/admin/settings/ai/training'
     )
     expect(training).toMatchObject({
-      defaultMessage: 'Quackback AI training',
+      defaultMessage: 'T-Ex LLM training',
       messageId: 'ask.destination.settings_ai_training',
     })
   })

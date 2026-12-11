@@ -99,7 +99,7 @@ function renderCard(
       senders={{ ...NONE, ...over.senders }}
       identities={over.identities ?? [HELLO, NEWS, PENDING]}
       platformFrom={over.platformFrom === undefined ? PLATFORM : over.platformFrom}
-      platformName={over.platformName ?? 'Quackback address'}
+      platformName={over.platformName ?? 'T-Ex LLM address'}
       platformInbox={over.platformInbox ?? null}
       forwardingTarget={over.forwardingTarget ?? null}
       forwardingTargetPermitted={over.forwardingTargetPermitted ?? null}
@@ -236,7 +236,7 @@ describe('a chosen address that cannot send', () => {
         senders={{ ...NONE, changelog: { mode: 'address', id: 'ca_old' } }}
         identities={[{ id: 'ca_old', label: 'Acme <news@old.example>', live: false, lapsed: true }]}
         platformFrom={PLATFORM}
-        platformName="Quackback address"
+        platformName="T-Ex LLM address"
         platformInbox={null}
         forwardingTarget={null}
         forwardingTargetPermitted={null}
@@ -257,7 +257,7 @@ describe('a chosen address that cannot send', () => {
         senders={{ ...NONE, default: { mode: 'address', id: 'ca_odd' } }}
         identities={[{ id: 'ca_odd', label: 'Acme <Support> <help@pending.example>', live: false }]}
         platformFrom={PLATFORM}
-        platformName="Quackback address"
+        platformName="T-Ex LLM address"
         platformInbox={null}
         forwardingTarget={null}
         forwardingTargetPermitted={null}
@@ -288,9 +288,9 @@ describe('a chosen address that cannot send', () => {
 })
 
 describe('the default sender', () => {
-  it('offers the verified addresses and the Quackback address', () => {
+  it('offers the verified addresses and the T-Ex LLM address', () => {
     renderCard()
-    expect(options('Default')).toEqual([HELLO.label, NEWS.label, `Quackback address (${PLATFORM})`])
+    expect(options('Default')).toEqual([HELLO.label, NEWS.label, `T-Ex LLM address (${PLATFORM})`])
   })
 
   it('says what email sends from while no default is chosen', () => {
@@ -422,7 +422,7 @@ describe('support', () => {
     ).toBeTruthy()
   })
 
-  it('names the Quackback address as the fallback when no default is chosen', () => {
+  it('names the T-Ex LLM address as the fallback when no default is chosen', () => {
     renderCard({
       hasInboundRoute: true,
       senders: { support: { mode: 'inbox' } },
@@ -466,7 +466,7 @@ describe('showing only some rows', () => {
     expect(screen.getByText(`Replies come from ${HELLO.label}.`)).toBeTruthy()
   })
 
-  it('names the Quackback address as that default when none is chosen', () => {
+  it('names the T-Ex LLM address as that default when none is chosen', () => {
     renderCard({ rows: ['support'] })
     expect(screen.getByText(`Replies come from ${PLATFORM}.`)).toBeTruthy()
   })

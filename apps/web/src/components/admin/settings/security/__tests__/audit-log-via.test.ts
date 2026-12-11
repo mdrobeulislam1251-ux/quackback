@@ -34,10 +34,10 @@ describe('attributionLine', () => {
     )
     expect(
       attributionLine(
-        { channel: 'assistant', clientName: 'Quackback AI', onBehalfOfName: 'Jane Doe' },
+        { channel: 'assistant', clientName: 'T-Ex LLM', onBehalfOfName: 'Jane Doe' },
         intl
       )
-    ).toBe('via assistant · Quackback AI for Jane Doe')
+    ).toBe('via assistant · T-Ex LLM for Jane Doe')
   })
 
   it('shows the product name for an assistant row stored under the former default name', () => {
@@ -46,7 +46,7 @@ describe('attributionLine', () => {
         { channel: 'assistant', clientName: 'Quinn', onBehalfOfName: 'Jane Doe' },
         intl
       )
-    ).toBe('via assistant · Quackback AI for Jane Doe')
+    ).toBe('via assistant · T-Ex LLM for Jane Doe')
   })
 
   it('keeps a client name that happens to match the former default outside the assistant channel', () => {

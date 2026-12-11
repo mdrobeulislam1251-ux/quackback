@@ -201,7 +201,7 @@ describe.skipIf(!fixture.available)('sending addresses (real DB, rolled back)', 
     vi.stubEnv('EMAIL_SMTP_HOST', '')
     vi.stubEnv('EMAIL_RESEND_API_KEY', '')
     vi.stubEnv('RESEND_API_KEY', '')
-    vi.stubEnv('EMAIL_FROM', 'Quackback <notifications@mail.platform.test>')
+    vi.stubEnv('EMAIL_FROM', 'T-Ex LLM <notifications@mail.platform.test>')
     vi.stubEnv('EMAIL_INBOUND_DOMAIN', 'mail.platform.test')
     // Many workspaces share the provider account, so the guard is strict.
     vi.stubEnv('QUACKBACK_TENANCY', 'pooled')

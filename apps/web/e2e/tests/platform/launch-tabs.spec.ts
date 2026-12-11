@@ -238,7 +238,7 @@ test(
 
         // Search (Ctrl+K) offers the Launch plan while it shows.
         await openSearch(admin)
-        const search = admin.getByRole('combobox', { name: 'Search Quackback' })
+        const search = admin.getByRole('combobox', { name: 'Search T-Ex LLM' })
         await search.fill('launch plan')
         await expect(admin.getByRole('option', { name: /Launch plan/ })).toBeVisible()
         await admin.keyboard.press('Escape')
@@ -267,7 +267,7 @@ test(
         await admin.goto('/admin/feedback')
         await expect(admin.getByTestId('launch-plan-dock')).toHaveCount(0)
         await openSearch(admin)
-        await admin.getByRole('combobox', { name: 'Search Quackback' }).fill('launch plan')
+        await admin.getByRole('combobox', { name: 'Search T-Ex LLM' }).fill('launch plan')
         await expect(admin.getByRole('option', { name: /Launch plan/ })).toHaveCount(0)
       })
     )

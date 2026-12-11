@@ -30,7 +30,7 @@ export const Route = createFileRoute('/_portal/changelog/$entryId')({
       entryId,
       locale,
       entryTitle: entry.title,
-      workspaceName: context.settings?.name ?? 'Quackback',
+      workspaceName: context.settings?.name ?? 'T-Ex LLM',
       canonicalUrl: pageCanonical('changelog', `/changelog/${entryId}`, context),
     }
   },

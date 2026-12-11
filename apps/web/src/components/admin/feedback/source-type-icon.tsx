@@ -65,7 +65,7 @@ const SOURCE_TYPE_COLORS: Record<string, string> = {
 /** Intrinsic source-type labels; provider labels are derived from the manifest.
  *  These are names; the sources named by a word are worded in {@link sourceTypeLabel}. */
 const INTRINSIC_SOURCE_LABELS: Record<string, string> = {
-  quackback: 'Quackback',
+  quackback: 'T-Ex LLM',
   api: 'API',
   csv: 'CSV Import',
   email: 'Email',
@@ -120,7 +120,7 @@ export function SourceTypeIcon({ sourceType, size = 'md', className }: SourceTyp
       )}
       title={sourceTypeLabel(sourceType, intl)}
     >
-      {isLogo && <img src="/logo.png" alt="Quackback" className={cn('rounded-sm', s.logo)} />}
+      {isLogo && <img src="/logo.png" alt="T-Ex LLM" className={cn('rounded-sm', s.logo)} />}
       {!isLogo && Icon && <Icon className={s.icon} />}
       {!isLogo && !Icon && (
         <span className={cn('font-semibold', s.fallback)}>

@@ -597,7 +597,7 @@ export function evaluateFingerprint(
     return {
       ok: false,
       code: 'settings_row_missing',
-      detail: 'workspace database has no settings row — not migrated, or not a Quackback database',
+      detail: 'workspace database has no settings row — not migrated, or not a T-Ex LLM database',
     }
   }
   if (observed.settingsRowCount !== 1) {

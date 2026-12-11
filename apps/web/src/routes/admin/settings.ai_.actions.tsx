@@ -28,7 +28,7 @@ import { adminPageHead } from '@/lib/client/admin-head'
 import { seedAdminAreas } from '@/lib/shared/i18n'
 
 export const Route = createFileRoute('/admin/settings/ai_/actions')({
-  head: adminPageHead('Quackback AI actions'),
+  head: adminPageHead('T-Ex LLM actions'),
   beforeLoad: ({ context }) => {
     assertSettingsPageAccess(context.permissions, '/admin/settings/ai/actions')
   },
@@ -92,7 +92,7 @@ function ConnectorsPage() {
               description={intl.formatMessage({
                 id: 'automation.actions.empty.description',
                 defaultMessage:
-                  'MCP servers give Quackback AI tools from your own systems. Only add servers you trust.',
+                  'MCP servers give T-Ex LLM tools from your own systems. Only add servers you trust.',
               })}
             />
           )}

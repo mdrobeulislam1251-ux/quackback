@@ -10,7 +10,7 @@ export const zapierSetup: ProviderSetup = {
   },
   summary: {
     id: 'admin.integrationProviders.zapier.setup.summary',
-    defaultMessage: 'Connect Quackback to 6,000+ apps with Zapier automations.',
+    defaultMessage: 'Connect T-Ex LLM to 6,000+ apps with Zapier automations.',
   },
   steps: [
     {
@@ -21,7 +21,7 @@ export const zapierSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.zapier.setup.step2',
       defaultMessage:
-        'Copy the webhook URL from Zapier and paste it below, then click <b>Save</b>. Quackback will send a test payload.',
+        'Copy the webhook URL from Zapier and paste it below, then click <b>Save</b>. T-Ex LLM will send a test payload.',
     },
     {
       id: 'admin.integrationProviders.zapier.setup.step3',

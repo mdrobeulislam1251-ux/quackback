@@ -263,7 +263,7 @@ describe('ConversationAttributesList', () => {
 
     expect(await screen.findByText('Let AI detect this attribute')).toBeInTheDocument()
     expect(
-      screen.getByText('Quackback AI classifies conversations it participates in.')
+      screen.getByText('T-Ex LLM classifies conversations it participates in.')
     ).toBeInTheDocument()
     void user
   })

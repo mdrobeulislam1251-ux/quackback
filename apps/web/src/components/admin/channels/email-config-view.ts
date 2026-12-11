@@ -39,7 +39,7 @@ export const platformAddressName = (intl: IntlShape, mode: AddressMode | undefin
       })
     : intl.formatMessage({
         id: 'admin.settings.domains.sending.emailConfigView.platformAddress',
-        defaultMessage: 'Quackback address',
+        defaultMessage: 'T-Ex LLM address',
       })
 
 /** "Sender name <address>", the sender name being the workspace's when unset. */

@@ -23,7 +23,7 @@ describe('unavailableResponse', () => {
     })
     const html = await res.text()
     expect(html).toContain('href="https://app.example.com/login"')
-    expect(html).toContain('Sign in to Quackback')
+    expect(html).toContain('Sign in to T-Ex LLM')
     expect(html).toContain('This workspace is paused')
   })
 
@@ -32,7 +32,7 @@ describe('unavailableResponse', () => {
     const html = await (
       await unavailableResponse(browser(), 'deleted', { status: 404, host: 't1.example.com' })
     ).text()
-    expect(html).not.toContain('Sign in to Quackback')
+    expect(html).not.toContain('Sign in to T-Ex LLM')
     expect(html).toContain('t1.example.com has been deleted by the team that ran it.')
   })
 

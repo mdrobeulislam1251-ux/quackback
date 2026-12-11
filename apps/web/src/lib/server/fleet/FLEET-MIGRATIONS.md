@@ -1,6 +1,6 @@
 # Migrating a fleet
 
-How a pooled Quackback fleet gets its workspace databases from one schema version
+How a pooled T-Ex LLM fleet gets its workspace databases from one schema version
 to the next (`SAAS-HOSTING-STACK.md` §10).
 
 `QUACKBACK_TENANCY=single` — every self-hosted install — is untouched by all of

@@ -109,7 +109,7 @@ describe('serverFnFetch on a call from an older build', () => {
     )
     expect(reload).toHaveBeenCalledTimes(1)
     expect(describeError(error, "Couldn't load inbox", { team: true, online: true })).toEqual({
-      title: 'Quackback was updated',
+      title: 'T-Ex LLM was updated',
       description: 'Reload to keep working.',
       action: 'reload',
     })

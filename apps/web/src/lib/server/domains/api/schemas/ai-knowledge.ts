@@ -218,7 +218,7 @@ registerPath('/ai/documents', {
   get: {
     tags: [TAG],
     summary: 'List knowledge documents',
-    description: `The PDF and Word documents Quackback AI answers from, newest first, each with its status, failure reason and availability. ${READ_RULE}`,
+    description: `The PDF and Word documents T-Ex LLM answers from, newest first, each with its status, failure reason and availability. ${READ_RULE}`,
     parameters: pageParams,
     responses: {
       200: {

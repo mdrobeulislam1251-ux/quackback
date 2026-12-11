@@ -26,7 +26,7 @@ export const Route = createFileRoute('/_portal/u/$principalId')({
     }
     return {
       profile,
-      workspaceName: context.settings?.name ?? 'Quackback',
+      workspaceName: context.settings?.name ?? 'T-Ex LLM',
       // A profile is on every host; its canonical is the primary domain's.
       baseUrl: context.sectionLinks?.primary ?? context.baseUrl ?? '',
     }

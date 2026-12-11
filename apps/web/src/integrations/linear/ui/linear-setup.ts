@@ -22,7 +22,7 @@ export const linearSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.linear.setup.step1',
       defaultMessage:
-        'Click <b>Connect Linear</b> to authorize Quackback to create issues in your Linear workspace.',
+        'Click <b>Connect Linear</b> to authorize T-Ex LLM to create issues in your Linear workspace.',
     },
     {
       id: 'admin.integrationProviders.linear.setup.step2',

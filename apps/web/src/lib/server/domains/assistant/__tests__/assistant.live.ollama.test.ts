@@ -91,9 +91,7 @@ describe.skipIf(!reachable)('assistant runtime (live AI endpoint)', () => {
       assistantPrincipalId: 'principal_assistant' as never,
       role: 'customer_support',
       surface: 'widget',
-      messages: [
-        { sender: 'customer', content: "I'd like to learn more about Quackback pricing." },
-      ],
+      messages: [{ sender: 'customer', content: "I'd like to learn more about T-Ex LLM pricing." }],
       onActivity: (activity) => pricingActivities.push(activity),
     })
     expect(pricingActivities).toContainEqual({ kind: 'tool', tool: 'search' })

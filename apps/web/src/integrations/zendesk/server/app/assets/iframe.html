@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Quackback</title>
+  <title>T-Ex LLM</title>
   <style>
     body { margin: 0; font-family: system-ui, sans-serif; }
     .loading { display: flex; align-items: center; justify-content: center; height: 100vh; color: #666; font-size: 14px; }
@@ -22,7 +22,7 @@
         var baseUrl = metadata.settings.quackback_url;
         if (!baseUrl) {
           document.getElementById('app').className = 'error';
-          document.getElementById('app').textContent = 'Quackback URL not configured. Go to app settings.';
+          document.getElementById('app').textContent = 'T-Ex LLM URL not configured. Go to app settings.';
           return;
         }
 

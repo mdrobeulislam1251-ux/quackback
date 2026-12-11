@@ -131,7 +131,7 @@ export function registerAiKnowledgeTools(server: McpServer, auth: McpAuthContext
     name: 'list_knowledge_documents',
     title: 'List AI knowledge documents',
     permissions: anyAi,
-    description: `List the PDF and Word documents Quackback AI answers from, newest first. Each has its status (processing, ready or failed), a failure reason when it failed, and its availability: agent (answers customers) and copilot (helps teammates). Needs ai.customer.manage or ai.teammate.manage.
+    description: `List the PDF and Word documents T-Ex LLM answers from, newest first. Each has its status (processing, ready or failed), a failure reason when it failed, and its availability: agent (answers customers) and copilot (helps teammates). Needs ai.customer.manage or ai.teammate.manage.
 Examples: {}; {"limit":50}`,
     schema: listSchema,
     annotations: READ_ONLY,
@@ -175,7 +175,7 @@ Example: {"id":"assistant_document_01h455vb4pex5vsknk084sn02q"}`,
     name: 'upload_knowledge_document',
     title: 'Upload an AI knowledge document',
     permissions: anyAi,
-    description: `Add a document for Quackback AI to answer from, or replace one's file. Send either contentBase64 (a PDF or Word file, max ${UPLOAD_LIMIT} decoded) or text (plain text, saved as a Word document). The document is read in the background: it starts as processing; check it with get_knowledge_document. availability defaults to every assistant you manage; putting it on the Agent needs ai.customer.manage. With replace_id only the file is replaced: the document keeps its id, title and availability (title and availability are refused there; use update_knowledge_document). A ready document keeps answering from its current file while the new one is read: it stays ready with replacementFileName set, then takes the new file, or keeps the current one and says why in replacementFailure. For a larger file use the REST API (POST /api/v1/ai/documents, up to 50 MB).
+    description: `Add a document for T-Ex LLM to answer from, or replace one's file. Send either contentBase64 (a PDF or Word file, max ${UPLOAD_LIMIT} decoded) or text (plain text, saved as a Word document). The document is read in the background: it starts as processing; check it with get_knowledge_document. availability defaults to every assistant you manage; putting it on the Agent needs ai.customer.manage. With replace_id only the file is replaced: the document keeps its id, title and availability (title and availability are refused there; use update_knowledge_document). A ready document keeps answering from its current file while the new one is read: it stays ready with replacementFileName set, then takes the new file, or keeps the current one and says why in replacementFailure. For a larger file use the REST API (POST /api/v1/ai/documents, up to 50 MB).
 Examples:
 {"name":"refund-policy.pdf","contentBase64":"JVBERi0xLjQK..."}
 {"name":"Shipping FAQ","text":"We ship worldwide.\\nOrders leave within 2 days.","availability":{"agent":true,"copilot":true}}`,
@@ -338,7 +338,7 @@ Example: {"id":"assistant_document_01h455vb4pex5vsknk084sn02q"}`,
     name: 'list_knowledge_snippets',
     title: 'List AI knowledge snippets',
     permissions: anyAi,
-    description: `List the snippets (short Q&A or facts) Quackback AI answers from, newest first, enabled or not, each with its availability. Needs ai.customer.manage or ai.teammate.manage.
+    description: `List the snippets (short Q&A or facts) T-Ex LLM answers from, newest first, enabled or not, each with its availability. Needs ai.customer.manage or ai.teammate.manage.
 Examples: {}; {"limit":50}`,
     schema: listSchema,
     annotations: READ_ONLY,
@@ -379,7 +379,7 @@ Example: {"id":"assistant_snippet_01h455vb4pex5vsknk084sn02q"}`,
     name: 'create_knowledge_snippet',
     title: 'Create an AI knowledge snippet',
     permissions: anyAi,
-    description: `Add a snippet: a short fact or Q&A Quackback AI answers from (title up to 120 characters, content up to 2,000). availability defaults to every assistant you manage; putting it on the Agent needs ai.customer.manage.
+    description: `Add a snippet: a short fact or Q&A T-Ex LLM answers from (title up to 120 characters, content up to 2,000). availability defaults to every assistant you manage; putting it on the Agent needs ai.customer.manage.
 Examples: {"title":"Refund window","content":"Refunds are accepted within 30 days of purchase."}; {"title":"Escalation contact","content":"Escalate billing disputes to finance@acme.test.","availability":{"agent":false,"copilot":true}}`,
     schema: {
       title: z.string().trim().min(1).max(120),

@@ -22,7 +22,7 @@ export const githubSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.github.setup.step1',
       defaultMessage:
-        'Click <b>Connect GitHub</b> to authorize Quackback to create issues in your GitHub repositories.',
+        'Click <b>Connect GitHub</b> to authorize T-Ex LLM to create issues in your GitHub repositories.',
     },
     {
       id: 'admin.integrationProviders.github.setup.step2',

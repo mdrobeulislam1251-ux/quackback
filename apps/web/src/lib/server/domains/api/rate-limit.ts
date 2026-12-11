@@ -39,7 +39,7 @@ function warnIfForwardedHeaders(headers: Headers): void {
   warnedForwardedHeaders = true
   log.warn(
     {},
-    'Request carries forwarding headers while TRUSTED_PROXY_HOPS is 0. If Quackback runs behind a reverse proxy, set TRUSTED_PROXY_HOPS to the number of proxies in front of it, otherwise every client shares one rate-limit bucket. If clients connect directly, ignore this and keep 0.'
+    'Request carries forwarding headers while TRUSTED_PROXY_HOPS is 0. If T-Ex LLM runs behind a reverse proxy, set TRUSTED_PROXY_HOPS to the number of proxies in front of it, otherwise every client shares one rate-limit bucket. If clients connect directly, ignore this and keep 0.'
   )
 }
 

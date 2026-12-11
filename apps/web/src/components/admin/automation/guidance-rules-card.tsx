@@ -744,7 +744,7 @@ function GuidanceRuleDialog({
     if (!instruction.trim()) {
       nextErrors.instruction = intl.formatMessage({
         id: 'automation.agent.guidance.instructionRequired',
-        defaultMessage: 'Describe what Quackback AI should do.',
+        defaultMessage: 'Describe what T-Ex LLM should do.',
       })
     } else if (instruction.length > ASSISTANT_GUIDANCE_INSTRUCTION_MAX_LENGTH) {
       nextErrors.instruction = intl.formatMessage({
@@ -921,7 +921,7 @@ function GuidanceRuleDialog({
             <Label htmlFor="guidance-instruction">
               {intl.formatMessage({
                 id: 'automation.agent.guidance.instructionLabel',
-                defaultMessage: 'What should Quackback AI do?',
+                defaultMessage: 'What should T-Ex LLM do?',
               })}
             </Label>
             <Textarea

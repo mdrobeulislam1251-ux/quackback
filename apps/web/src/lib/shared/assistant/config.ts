@@ -4,7 +4,7 @@ import type { AssistantSurface } from './surfaces'
 export const ASSISTANT_CONFIG_VERSION = 4 as const
 export const ASSISTANT_NAME_MAX_LENGTH = 80
 /** The name the AI agent uses for itself unless a workspace chooses another. */
-export const ASSISTANT_PRODUCT_NAME = 'Quackback AI'
+export const ASSISTANT_PRODUCT_NAME = 'T-Ex LLM'
 export const ASSISTANT_AVATAR_URL_MAX_LENGTH = 2_000
 export const ASSISTANT_ADDITIONAL_INSTRUCTIONS_MAX_LENGTH = 2_000
 
@@ -53,8 +53,8 @@ export const assistantAvatarUrlSchema = z
     message: 'Avatar URL must be a stored asset ref or HTTP(S) URL',
   })
 
-/** The default name the assistant was first stored under. */
-const FORMER_ASSISTANT_DEFAULT_NAME = 'Quinn'
+/** The default names the assistant was first stored under. */
+const FORMER_ASSISTANT_DEFAULT_NAMES = new Set(['Quinn', 'Quackback AI'])
 
 /**
  * The name customers see for the assistant. Stored configs, principals and audit
@@ -62,7 +62,7 @@ const FORMER_ASSISTANT_DEFAULT_NAME = 'Quinn'
  * other name, including one a workspace chose, is returned unchanged.
  */
 export function displayAssistantName(name: string): string {
-  return name.trim() === FORMER_ASSISTANT_DEFAULT_NAME ? ASSISTANT_PRODUCT_NAME : name
+  return FORMER_ASSISTANT_DEFAULT_NAMES.has(name.trim()) ? ASSISTANT_PRODUCT_NAME : name
 }
 
 export const assistantIdentitySchema = z.object({

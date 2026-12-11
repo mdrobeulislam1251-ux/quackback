@@ -170,7 +170,7 @@ describe('a Down alert in each chat message', () => {
       'Review and post',
       'Snooze',
       'Not an outage',
-      'Open in Quackback',
+      'Open in T-Ex LLM',
     ])
     // Every button is a link to the incident page; none carries an action id to act on.
     for (const element of actions.elements) {
@@ -189,7 +189,7 @@ describe('a Down alert in each chat message', () => {
     expect(actions.elements.map((e) => e.text.text)).toEqual([
       'Review and post',
       'Not an outage',
-      'Open in Quackback',
+      'Open in T-Ex LLM',
     ])
   })
 
@@ -205,7 +205,7 @@ describe('a Down alert in each chat message', () => {
       'Posted: Checkout API is unavailable. Posted automatically at 09:51 UTC · subscribers emailed'
     )
     const actions = message.blocks!.at(-1) as { elements: { text: { text: string } }[] }
-    expect(actions.elements.map((e) => e.text.text)).toEqual(['Open in Quackback'])
+    expect(actions.elements.map((e) => e.text.text)).toEqual(['Open in T-Ex LLM'])
   })
 
   it('posts nothing for a monitor event without its alert, never a generic message', () => {

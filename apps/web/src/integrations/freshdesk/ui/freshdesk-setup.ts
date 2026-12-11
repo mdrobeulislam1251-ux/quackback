@@ -26,7 +26,7 @@ export const freshdeskSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.freshdesk.setup.step2',
       defaultMessage:
-        'Enter your Freshdesk subdomain and API key below, then click <b>Save</b>. Quackback will verify the connection.',
+        'Enter your Freshdesk subdomain and API key below, then click <b>Save</b>. T-Ex LLM will verify the connection.',
     },
     SETUP_WORDS.lookupByEmail,
   ],

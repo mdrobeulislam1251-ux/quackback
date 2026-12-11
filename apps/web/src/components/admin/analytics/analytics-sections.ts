@@ -35,7 +35,7 @@ export const SECTION_NAV_ITEMS: SectionNavItem[] = [
   },
   {
     key: 'ai',
-    label: { id: 'admin.analytics.sections.ai', defaultMessage: 'Quackback AI' },
+    label: { id: 'admin.analytics.sections.ai', defaultMessage: 'T-Ex LLM' },
     icon: SparklesIcon,
   },
   {

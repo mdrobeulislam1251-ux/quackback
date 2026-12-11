@@ -22,7 +22,7 @@ export const jiraSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.jira.setup.step1',
       defaultMessage:
-        'Click <b>Connect Jira</b> to authorize Quackback to create issues in your Jira instance.',
+        'Click <b>Connect Jira</b> to authorize T-Ex LLM to create issues in your Jira instance.',
     },
     {
       id: 'admin.integrationProviders.jira.setup.step2',

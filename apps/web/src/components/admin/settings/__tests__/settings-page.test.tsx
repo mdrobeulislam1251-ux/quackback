@@ -202,7 +202,7 @@ describe('SettingsPage', () => {
       ).toBeTruthy()
     })
 
-    it('titles a Quackback AI tab with the module and shows the tabs, translated', () => {
+    it('titles a T-Ex LLM tab with the module and shows the tabs, translated', () => {
       render(
         <IntlProvider
           locale="de"
@@ -221,8 +221,8 @@ describe('SettingsPage', () => {
           </QueryClientProvider>
         </IntlProvider>
       )
-      expect(screen.getByRole('heading', { level: 1, name: 'Quackback AI' })).toBeInTheDocument()
-      const tabs = within(screen.getByRole('navigation', { name: 'Quackback AI' }))
+      expect(screen.getByRole('heading', { level: 1, name: 'T-Ex LLM' })).toBeInTheDocument()
+      const tabs = within(screen.getByRole('navigation', { name: 'T-Ex LLM' }))
       expect(tabs.getByRole('link', { name: 'Einrichtung' }).getAttribute('href')).toBe(
         '/admin/settings/ai/setup'
       )

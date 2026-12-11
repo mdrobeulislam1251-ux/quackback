@@ -799,14 +799,14 @@ function AddOnsCard(props: {
             <div className="text-[13px] font-medium">
               <FormattedMessage
                 id="admin.settings.workspace.billingSettings.removeQuackbackBranding"
-                defaultMessage="Remove Quackback branding"
+                defaultMessage="Remove T-Ex LLM branding"
               />
             </div>
             <div className="text-[12px] text-muted-foreground">
               <FormattedMessage
                 id="admin.settings.workspace.billingSettings.hideBranding"
                 defaultMessage={
-                  'Hide "Powered by Quackback" on the portal, widget, and emails. {price}.'
+                  'Hide "Powered by T-Ex LLM" on the portal, widget, and emails. {price}.'
                 }
                 values={{ price }}
               />

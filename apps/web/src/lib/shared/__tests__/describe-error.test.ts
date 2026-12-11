@@ -54,7 +54,7 @@ describe('describeError', () => {
       'Failed to fetch dynamically imported module: https://acme.example/assets/roadmap-abc.js'
     )
     expect(describeError(stale, FALLBACK, team)).toEqual({
-      title: 'Quackback was updated',
+      title: 'T-Ex LLM was updated',
       description: 'Reload to keep working.',
       action: 'reload',
     })

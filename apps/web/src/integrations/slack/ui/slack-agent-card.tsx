@@ -16,7 +16,7 @@ const WORDS = {
   description: {
     id: 'admin.integrationProviders.slack.agent.description',
     defaultMessage:
-      'Mention @Quackback in a thread, DM it, or use /quackback. Team members can ask questions and approve proposed feedback or tickets.',
+      'Mention @T-Ex LLM in a thread, DM it, or use /quackback. Team members can ask questions and approve proposed feedback or tickets.',
   },
   needsPermission: {
     id: 'admin.integrationProviders.slack.agent.needsPermission',

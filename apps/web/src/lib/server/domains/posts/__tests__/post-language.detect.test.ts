@@ -451,7 +451,7 @@ describe('detectPostLanguage', () => {
         'fr',
         post(
           'Le widget plante',
-          '```\nUncaught ReferenceError: Quackback is not defined\n    at HTMLDocument.<anonymous> (index.html:12)\n    at load (widget.min.js:1)\n```'
+          '```\nUncaught ReferenceError: T-Ex LLM is not defined\n    at HTMLDocument.<anonymous> (index.html:12)\n    at load (widget.min.js:1)\n```'
         ),
       ],
       [

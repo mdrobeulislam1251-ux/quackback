@@ -75,7 +75,7 @@ describe('a database whose floor is above this build', () => {
   it('stops the boot CLI with exit 1 and tells the operator to upgrade or restore', async () => {
     const result = await boot()
     expect(result.code).toBe(1)
-    expect(result.output).toContain(`needs Quackback ${FLOOR} or newer`)
+    expect(result.output).toContain(`needs T-Ex LLM ${FLOOR} or newer`)
     expect(result.output).toMatch(/Upgrade this deployment/)
     expect(result.output).toMatch(/restore a backup/)
     // Worded for the operator: no stack trace burying it.

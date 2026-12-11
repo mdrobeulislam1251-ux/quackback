@@ -54,7 +54,7 @@ const LOCALES = ['de', 'ar', 'zh-cn'] as const
 const AWAY_MESSAGE = "We're away right now. Leave a message and we'll get back to you by email."
 
 /** Product names the catalogue keeps in Latin letters in every language. */
-const PRODUCT_NAMES = ['Messenger', 'Markdown', 'SDK', 'Quackback']
+const PRODUCT_NAMES = ['Messenger', 'Markdown', 'SDK', 'T-Ex LLM']
 
 /** The example teammate a setting's hint names, kept as written in every language. */
 const EXAMPLE_NAMES = ['Alex']

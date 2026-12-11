@@ -337,7 +337,7 @@ describe('resolveWorkspaceAndContinue', () => {
     expect(html).toContain('This workspace isn&#39;t available')
     expect(html).toContain('&lt;img src=x onerror=alert(1)&gt;')
     expect(html).not.toContain('<img src=x')
-    expect(html).toContain('Powered by Quackback')
+    expect(html).toContain('Powered by T-Ex LLM')
   })
 
   it('answers a JSON client with a stable code and no reason', async () => {
@@ -431,7 +431,7 @@ describe('resolveWorkspaceAndContinue', () => {
       kind: 'refused',
       workspaceKey: 'inst_a',
       code: 'app_below_floor',
-      detail: 'this database needs Quackback 0.18.0 or newer, and this build is 0.17.0',
+      detail: 'this database needs T-Ex LLM 0.18.0 or newer, and this build is 0.17.0',
     })
     const res = (await serve('t1.localhost')) as Response
     expect(res.status).toBe(503)

@@ -125,7 +125,7 @@ export async function handleSlackDecision(
       client,
       channel,
       user,
-      'Only linked Quackback team members can decide proposals.'
+      'Only linked T-Ex LLM team members can decide proposals.'
     )
     return
   }
@@ -170,7 +170,7 @@ export async function handleSlackDecision(
     getToolSpecByName(pending.toolName) ??
     (actor
       ? ((await getConnectorSpecByToolName(pending.toolName, 'workspace')) ??
-        (await getWorkspaceMcpSpecByName(pending.toolName, actor, 'Quackback AI')))
+        (await getWorkspaceMcpSpecByName(pending.toolName, actor, 'T-Ex LLM')))
       : null)
   if (
     !terminal &&
@@ -230,7 +230,7 @@ export async function handleSlackDecision(
       ? `Approved${result.decidedById && result.decidedById !== person.id ? '' : ` by <@${user}>`}${link ? ` → <${link}|Open>` : ''}`
       : result.status === 'rejected'
         ? `Rejected${result.decidedById && result.decidedById !== person.id ? '' : ` by <@${user}>`}`
-        : 'The action could not be completed. Check Quackback before retrying.'
+        : 'The action could not be completed. Check T-Ex LLM before retrying.'
   const blocks = (payload.message?.blocks ?? []).map((block: Payload) =>
     block.type === 'actions' &&
     block.elements?.some(
@@ -524,15 +524,15 @@ async function handleSlackQuestion(input: {
       !runtime.config.agents.workspace.slack.enabled ||
       !runtime.config.agents.workspace.capabilities.qa
     ) {
-      await replyError('Enable the AI assistant in Quackback’s Slack settings first.')
+      await replyError('Enable the AI assistant in T-Ex LLM’s Slack settings first.')
       return
     }
     if (!isAssistantConfigured()) {
-      await replyError('Configure an AI model in Quackback first.')
+      await replyError('Configure an AI model in T-Ex LLM first.')
       return
     }
     if (!(await hasEntitlement('aiDrafts'))) {
-      await replyError('Your Quackback plan does not include teammate AI.')
+      await replyError('Your T-Ex LLM plan does not include teammate AI.')
       return
     }
     if (turnAbort.signal.aborted) return
@@ -544,20 +544,20 @@ async function handleSlackQuestion(input: {
     }
     if (turnAbort.signal.aborted) return
     if (missingSlackScopes(installation.scopes).length) {
-      await replyError('Reconnect Slack in Quackback to grant the assistant permissions.')
+      await replyError('Reconnect Slack in T-Ex LLM to grant the assistant permissions.')
       return
     }
     const person = await resolveSlackPrincipal(team, user, client)
     if (turnAbort.signal.aborted) return
     if (!person) {
       await replyError(
-        `I can only answer for Quackback team members. Sign in at ${getBaseUrl()}/admin with the email you use in Slack, then mention me again.`
+        `I can only answer for T-Ex LLM team members. Sign in at ${getBaseUrl()}/admin with the email you use in Slack, then mention me again.`
       )
       return
     }
     const actor = await slackMemberActor(person)
     if (!can(actor, PERMISSIONS.COPILOT_USE)) {
-      await replyError('You do not have permission to use Quackback’s AI assistant.')
+      await replyError('You do not have permission to use T-Ex LLM’s AI assistant.')
       return
     }
     if (turnAbort.signal.aborted) return
@@ -702,7 +702,7 @@ async function handleSlackQuestion(input: {
     if (stream && !stopped)
       await stream
         .stop({
-          markdown_text: `Something went wrong on my side. Try again in a moment.\n_AI-generated · ${escapeSlack(state?.config.identity.name ?? 'Quackback')} for ${escapeSlack(state?.workspaceName ?? '')}_`,
+          markdown_text: `Something went wrong on my side. Try again in a moment.\n_AI-generated · ${escapeSlack(state?.config.identity.name ?? 'T-Ex LLM')} for ${escapeSlack(state?.workspaceName ?? '')}_`,
         })
         .catch(() => {})
     else if (command) await replyError('Something went wrong on my side. Try again in a moment.')

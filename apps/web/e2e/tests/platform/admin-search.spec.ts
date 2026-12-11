@@ -170,7 +170,7 @@ test(
     const admin = await asPerson('admin')
     await admin.goto(`/admin/search?q=${tok}`)
     // The box has focus on load.
-    await expect(admin.getByRole('searchbox', { name: 'Search Quackback' })).toBeFocused()
+    await expect(admin.getByRole('searchbox', { name: 'Search T-Ex LLM' })).toBeFocused()
     const chips = admin.getByRole('group', { name: 'Filter by type' })
     await expect(chips.getByRole('button', { name: 'All' })).toHaveAttribute('aria-pressed', 'true')
     await expect(admin.getByRole('listitem').filter({ hasText: tok })).toHaveCount(20)

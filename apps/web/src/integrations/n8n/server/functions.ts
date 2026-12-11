@@ -26,7 +26,7 @@ export const saveN8nWebhookFn = createServerFn({ method: 'POST' })
       body: JSON.stringify({
         event: 'test',
         timestamp: new Date().toISOString(),
-        message: 'Quackback webhook test',
+        message: 'T-Ex LLM webhook test',
       }),
     })
 

@@ -350,7 +350,7 @@ describe('<ProviderDetailPage> page shell', () => {
       'Roles',
     ])
     expect(
-      screen.getByText('What Quackback takes from Acme SSO for each person.')
+      screen.getByText('What T-Ex LLM takes from Acme SSO for each person.')
     ).toBeInTheDocument()
     expect(screen.getAllByRole('navigation')).toHaveLength(1)
     expect(screen.queryByRole('heading', { name: /Delete|Remove|Danger/ })).not.toBeInTheDocument()

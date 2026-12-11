@@ -132,11 +132,11 @@ describe('buildTranslationPrompt', () => {
     const { system } = buildTranslationPrompt({
       title: 'Refunds',
       description: null,
-      content: 'Contact Quackback support.',
+      content: 'Contact T-Ex LLM support.',
       locale: 'de',
-      protectedTerms: ['Quackback', 'API'],
+      protectedTerms: ['T-Ex LLM', 'API'],
     })
-    expect(system).toContain('Quackback, API')
+    expect(system).toContain('T-Ex LLM, API')
     expect(system).toMatch(/never translate/i)
   })
 
@@ -246,18 +246,18 @@ describe('translateArticleForLocale', () => {
   it('writes a draft translation from the AI response', async () => {
     mockGetChatModel.mockReturnValue('gpt-test')
     mockGetHelpCenterConfig.mockResolvedValue({
-      autoTranslate: { enabled: true, protectedTerms: ['Quackback'] },
+      autoTranslate: { enabled: true, protectedTerms: ['T-Ex LLM'] },
       locales: { default: 'en', additional: ['de'], chrome: {} },
     })
     mockGetArticleById.mockResolvedValue({
       title: 'Refunds',
       description: 'How to get one',
-      content: 'Contact Quackback support.',
+      content: 'Contact T-Ex LLM support.',
     })
     mockChat.mockResolvedValue({
       title: 'Rückerstattungen',
       description: 'Wie man eine bekommt',
-      content: 'Kontaktieren Sie den Quackback-Support.',
+      content: 'Kontaktieren Sie den T-Ex LLM-Support.',
     })
 
     await translateArticleForLocale('article_1' as KbArticleId, 'de')
@@ -268,7 +268,7 @@ describe('translateArticleForLocale', () => {
         locale: 'de',
         title: 'Rückerstattungen',
         description: 'Wie man eine bekommt',
-        content: 'Kontaktieren Sie den Quackback-Support.',
+        content: 'Kontaktieren Sie den T-Ex LLM-Support.',
       }),
       null
     )

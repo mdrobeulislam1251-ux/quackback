@@ -159,6 +159,6 @@ describe('email header logo', () => {
       }
     )
     expect(html).toContain('alt="Acme Inc"')
-    expect(html).not.toContain('alt="Quackback"')
+    expect(html).not.toContain('alt="T-Ex LLM"')
   })
 })

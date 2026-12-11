@@ -29,7 +29,7 @@ export function buildClickUpTaskBody(
     '---',
     `**Submitted by:** ${author}`,
     `**Board:** ${post.boardSlug}`,
-    `[View in Quackback](${postUrl})`,
+    `[View in T-Ex LLM](${postUrl})`,
   ].join('\n')
 
   return { name: post.title, description }

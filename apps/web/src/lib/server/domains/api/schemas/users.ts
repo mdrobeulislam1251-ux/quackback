@@ -208,7 +208,7 @@ registerPath('/users/identify', {
               attributes: UserAttributesSchema.optional(),
               language: z.string().optional().meta({
                 description:
-                  "The person's language in your app, as a BCP-47 tag (for example de-DE). Recorded as their detected language when Quackback has that language, and used for emails while the person has not chosen one; any other tag is ignored. It never sets the language the person chose; to set that for them, use PATCH /users/{principalId} with language.",
+                  "The person's language in your app, as a BCP-47 tag (for example de-DE). Recorded as their detected language when T-Ex LLM has that language, and used for emails while the person has not chosen one; any other tag is ignored. It never sets the language the person chose; to set that for them, use PATCH /users/{principalId} with language.",
                 example: 'de-DE',
               }),
             })

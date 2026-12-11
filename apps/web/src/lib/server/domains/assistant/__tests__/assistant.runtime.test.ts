@@ -170,7 +170,7 @@ vi.mock('@/lib/server/domains/boards/board.service', () => ({
 const DEFAULT_RUNTIME_CONFIG: AssistantRuntimeConfig = {
   config: {
     version: 4 as const,
-    identity: { name: 'Quackback AI', avatarUrl: null },
+    identity: { name: 'T-Ex LLM', avatarUrl: null },
     agents: {
       workspace: structuredClone(DEFAULT_WORKSPACE_ASSISTANT),
       agent: {
@@ -206,7 +206,7 @@ const DEFAULT_RUNTIME_CONFIG: AssistantRuntimeConfig = {
     },
   },
   revision: 1,
-  workspaceName: 'Quackback',
+  workspaceName: 'T-Ex LLM',
 }
 
 const mockGetAssistantRuntimeConfig = vi.fn()

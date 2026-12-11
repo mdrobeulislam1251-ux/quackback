@@ -11,7 +11,7 @@ export function buildWidgetInstallPrompt(instanceUrl: string, pairingCode: strin
   const base = trimTrailingSlash(instanceUrl)
   const redeemUrl = `${base}/api/widget/install-context`
 
-  return `# Install the Quackback widget
+  return `# Install the T-Ex LLM widget
 
 Redeem the pairing code over HTTP; do not ask the user for the HMAC signing secret. Never invent a secret. Never print the signing secret after redeem.
 

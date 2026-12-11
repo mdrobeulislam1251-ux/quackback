@@ -49,7 +49,7 @@ const WORDS = {
   },
   reconnectTitle: {
     id: 'admin.integrationProviders.slack.reconnectTitle',
-    defaultMessage: 'Reconnect to enable @Quackback',
+    defaultMessage: 'Reconnect to enable @T-Ex LLM',
   },
   reconnectDescription: {
     id: 'admin.integrationProviders.slack.reconnectDescription',

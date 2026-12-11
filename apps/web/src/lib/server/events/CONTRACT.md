@@ -96,7 +96,7 @@ Reactions to events are **sinks**, not "hooks". Each implements
 - **sink** = a delivery target (email / notification / webhook / app_webhook /
   integration / workflow / ai / summary).
 - **connector** = a first-party integration's outbound `IntegrationDefinition.hook`.
-- **inbound handler** = an external → Quackback webhook receiver.
+- **inbound handler** = an external → T-Ex LLM webhook receiver.
 - **auth hook** = better-auth `hooks.before/after` (the only in-request hooks).
 
 **No external before-hooks — ever.** A third party in the write path couples your

@@ -21,7 +21,7 @@ export const SETTINGS_PAGES = {
   },
   '/admin/settings/support': { label: 'Support', labelId: 'admin.shell.settingsNav.support' },
   // The Quackback AI module, under AI & Automation. Its tabs are AUTOMATION_PAGES.
-  '/admin/settings/ai': { label: 'Quackback AI', labelId: 'admin.shell.settingsNav.ai' },
+  '/admin/settings/ai': { label: 'T-Ex LLM', labelId: 'admin.shell.settingsNav.ai' },
   // Feedback & Roadmaps
   '/admin/settings/boards': { label: 'Boards', labelId: 'admin.shell.settingsNav.boards' },
   '/admin/settings/statuses': { label: 'Statuses', labelId: 'admin.shell.settingsNav.statuses' },

@@ -18,7 +18,7 @@ export const MADE_NAMES = /(Teammate|Customer) [0-9a-z]{6,12}/
  */
 export const KEPT_AS_WRITTEN = [
   /\b(SSO|DNS|OAuth|OIDC|OpenID Connect|IdP|URL|URI|SMTP|SES|CSS|API|MCP|TXT|CNAME|JWKS|JWT|REST|2FA)\b/g,
-  /\b(Quackback|Stripe|Google Workspace|Google|GitHub|GitLab|Microsoft|Entra|Okta|Auth0|Keycloak|Amazon|Resend|Apple|Discord|Slack|Copilot|Facebook|LinkedIn|Reddit|Twitter \/ X)\b/g,
+  /\b(T-Ex LLM|Stripe|Google Workspace|Google|GitHub|GitLab|Microsoft|Entra|Okta|Auth0|Keycloak|Amazon|Resend|Apple|Discord|Slack|Copilot|Facebook|LinkedIn|Reddit|Twitter \/ X)\b/g,
   /\b(Free|Pro|Business|Enterprise)\b/g,
   /\b(UserInfo|groups|Realm|openid email profile)\b/g,
 ]

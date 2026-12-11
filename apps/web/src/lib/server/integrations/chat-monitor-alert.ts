@@ -108,7 +108,7 @@ export interface MonitorAlertLink {
  */
 export function monitorAlertLinks(alert: MonitorAlert, rootUrl: string): MonitorAlertLink[] {
   const page = `${rootUrl.replace(/\/$/, '')}${alert.path}`
-  const open = { label: 'Open in Quackback', url: page }
+  const open = { label: 'Open in T-Ex LLM', url: page }
   if (alert.kind !== 'down' || alert.posted || alert.hidden) return [open]
   return [
     { label: 'Review and post', url: `${page}?action=post`, primary: true },

@@ -287,7 +287,7 @@ export async function adminLeftovers(
   const { exact, patterns } = englishOnly(locale, opts.keyPrefixes)
   const ids = Object.keys(catalogue('en'))
   const latinAllowed = [
-    'Quackback',
+    'T-Ex LLM',
     // Key names in shortcut hints (the toaster's "alt+T").
     'alt+T',
     ...SAME_AS_ENGLISH_EVERYWHERE,

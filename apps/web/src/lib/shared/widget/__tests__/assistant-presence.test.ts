@@ -11,11 +11,11 @@ describe('resolveWidgetAssistant', () => {
 
   it('falls back to the product name and no avatar', () => {
     expect(resolveWidgetAssistant(true, { name: ' ' })).toEqual({
-      name: 'Quackback AI',
+      name: 'T-Ex LLM',
       avatarUrl: null,
     })
     expect(resolveWidgetAssistant(true, undefined)).toEqual({
-      name: 'Quackback AI',
+      name: 'T-Ex LLM',
       avatarUrl: null,
     })
   })

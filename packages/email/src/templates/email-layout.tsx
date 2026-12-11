@@ -34,7 +34,7 @@ function headerMarkOf(logoUrl: string | undefined, brand: EmailBranding): Header
 }
 
 const M = defineEmailMessages({
-  poweredBy: { id: 'email.layout.poweredBy', defaultMessage: 'Powered by Quackback' },
+  poweredBy: { id: 'email.layout.poweredBy', defaultMessage: 'Powered by T-Ex LLM' },
   reasonAuthor: {
     id: 'email.layout.reasonAuthor',
     defaultMessage: "You're receiving this because you submitted this feedback.",
@@ -101,7 +101,7 @@ export function EmailLayout({
   const fromContext = useEmailShowPoweredBy()
   const showPoweredBy = showPoweredByOverride ?? fromContext
   const brand = useEmailBranding()
-  const logoAlt = logoAltProp ?? brand.workspaceName ?? 'Quackback'
+  const logoAlt = logoAltProp ?? brand.workspaceName ?? 'T-Ex LLM'
   const mark = headerMarkOf(logoUrl, brand)
   return (
     <Html lang={lang ?? 'en'} dir={dir ?? 'ltr'}>

@@ -192,7 +192,7 @@ export class AppBelowFloorError extends Error {
 
   constructor(buildVersion: string, minAppVersion: string) {
     super(
-      `REFUSED [${APP_FLOOR_REFUSAL_CODE}] this database needs Quackback ${minAppVersion} or ` +
+      `REFUSED [${APP_FLOOR_REFUSAL_CODE}] this database needs T-Ex LLM ${minAppVersion} or ` +
         `newer, and this build is ${buildVersion}. A newer version has already upgraded this ` +
         'database and removed parts of the schema that this build reads and writes, so running ' +
         `it here would fail or damage data. Upgrade this deployment to ${minAppVersion} or ` +

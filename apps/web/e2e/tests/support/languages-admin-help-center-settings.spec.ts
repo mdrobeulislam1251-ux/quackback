@@ -35,7 +35,7 @@ const LANGUAGE_NAMES =
   /\b(English|Deutsch|Français|Español|Português|Nederlands|Polski)\b|العربية|Русский|中文|简体中文|繁體中文|ไทย|Українська|\((Brasil|Simplified|Traditional)\)/g
 
 /** Web terms the sentences keep as written: the scheme, the /hc path and the crawler files. */
-const WEB_TERMS = /http\(s\)|https?:\/\/\S+|\/hc\b|noindex|sitemap|robots\.txt|SDK|Quackback/g
+const WEB_TERMS = /http\(s\)|https?:\/\/\S+|\/hc\b|noindex|sitemap|robots\.txt|SDK|T-Ex LLM/g
 
 /** What the workspace wrote that the help center settings show. */
 async function writtenTexts(): Promise<string[]> {

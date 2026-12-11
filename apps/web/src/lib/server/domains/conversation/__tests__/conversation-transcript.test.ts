@@ -60,7 +60,7 @@ describe('renderConversationTranscript', () => {
       }),
       msg({
         senderType: 'agent',
-        author: { displayName: 'Quackback AI' } as TranscriptMessage['author'],
+        author: { displayName: 'T-Ex LLM' } as TranscriptMessage['author'],
         isAssistant: true,
         content: 'See this article',
         createdAt: '2026-07-04T09:18:00.000Z',
@@ -75,7 +75,7 @@ describe('renderConversationTranscript', () => {
     expect(out).toContain('[2026-07-04 09:15 UTC] Alice (visitor): I need help')
     expect(out).toContain('Jane (agent): Sure')
     expect(out).toContain('Jane (agent) · internal note: escalate to billing')
-    expect(out).toContain('Quackback AI (assistant): See this article')
+    expect(out).toContain('T-Ex LLM (assistant): See this article')
     expect(out).toContain('System: Conversation closed')
   })
 
@@ -93,7 +93,7 @@ describe('renderConversationTranscript', () => {
         content: 'Hi from a teammate',
       }),
     ])
-    expect(out).toContain('Quackback AI (assistant)')
+    expect(out).toContain('T-Ex LLM (assistant)')
     expect(out).toContain('Quinn (agent)')
   })
 
@@ -200,11 +200,11 @@ describe('renderConversationTranscript — deriving text and images from content
       msg({
         senderType: 'agent',
         isAssistant: true,
-        author: { displayName: 'Quackback AI' } as TranscriptMessage['author'],
+        author: { displayName: 'T-Ex LLM' } as TranscriptMessage['author'],
         content: 'Pick one\n[Billing] [Technical issue]',
         contentJson: { type: 'doc', content: [{ type: 'text', text: 'Pick one' }] },
       }),
     ])
-    expect(out).toContain('Quackback AI (assistant): Pick one\n[Billing] [Technical issue]')
+    expect(out).toContain('T-Ex LLM (assistant): Pick one\n[Billing] [Technical issue]')
   })
 })

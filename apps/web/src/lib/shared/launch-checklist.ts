@@ -524,7 +524,7 @@ function buildOutcomeTasks(
   const integration: LaunchTaskInput = {
     id: 'connect-integration',
     title: 'Connect an integration',
-    description: 'Keep Quackback in sync with the tools your team already uses.',
+    description: 'Keep T-Ex LLM in sync with the tools your team already uses.',
     completed: Boolean(status.hasIntegration),
     canAct: permissions.integrationManage,
     ...(features.integrations

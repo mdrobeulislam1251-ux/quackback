@@ -24,7 +24,7 @@ export const trelloSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.trello.setup.step2',
       defaultMessage:
-        'Click <b>Connect Trello</b> to authorize Quackback to access your Trello workspace.',
+        'Click <b>Connect Trello</b> to authorize T-Ex LLM to access your Trello workspace.',
     },
     {
       id: 'admin.integrationProviders.trello.setup.step3',

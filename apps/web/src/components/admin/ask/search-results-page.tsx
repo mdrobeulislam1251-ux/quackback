@@ -79,7 +79,7 @@ function SearchResultsView({ query, kind, page = 1 }: SearchResultsPageProps) {
   const kinds = searchableKinds((permission) => permissions.has(permission), featureFlags)
   const results = search.data?.results ?? []
   const go = (href: string) => void router.navigate({ href })
-  const searchLabel = f('ask.composer.search', 'Search Quackback')
+  const searchLabel = f('ask.composer.search', 'Search T-Ex LLM')
 
   return (
     <div className="min-h-full overflow-y-auto">

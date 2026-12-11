@@ -34,7 +34,7 @@ const COPY = {
     },
     owner: {
       id: 'workspaceUnavailable.deleted.owner',
-      defaultMessage: 'Do you run this workspace? Sign in to Quackback to restore it.',
+      defaultMessage: 'Do you run this workspace? Sign in to T-Ex LLM to restore it.',
     },
   },
   paused: {
@@ -45,7 +45,7 @@ const COPY = {
     },
     owner: {
       id: 'workspaceUnavailable.paused.owner',
-      defaultMessage: "Do you run this workspace? Sign in to Quackback to see why it's paused.",
+      defaultMessage: "Do you run this workspace? Sign in to T-Ex LLM to see why it's paused.",
     },
   },
   unknown: {
@@ -60,12 +60,12 @@ const COPY = {
     },
     owner: {
       id: 'workspaceUnavailable.unknown.owner',
-      defaultMessage: 'Setting up a workspace? Sign in to Quackback.',
+      defaultMessage: 'Setting up a workspace? Sign in to T-Ex LLM.',
     },
   },
 } as const
 
-const SIGN_IN = { id: 'workspaceUnavailable.signIn', defaultMessage: 'Sign in to Quackback' }
+const SIGN_IN = { id: 'workspaceUnavailable.signIn', defaultMessage: 'Sign in to T-Ex LLM' }
 const POWERED_BY = { id: 'workspaceUnavailable.poweredBy', defaultMessage: 'Powered by {brand}' }
 
 /**
@@ -156,7 +156,7 @@ p{margin:0;color:var(--muted);overflow-wrap:anywhere}
   <h1>${text(copy.title)}</h1>
   <p>${text(copy.body, { host: host || '…' })}</p>
   ${owner}
-  <a class="by" href="https://quackback.io">${QUACKBACK_DUCK_SVG}${text(POWERED_BY, { brand: 'Quackback' })}</a>
+  <a class="by" href="https://quackback.io">${QUACKBACK_DUCK_SVG}${text(POWERED_BY, { brand: 'T-Ex LLM' })}</a>
 </main>
 </body>
 </html>`

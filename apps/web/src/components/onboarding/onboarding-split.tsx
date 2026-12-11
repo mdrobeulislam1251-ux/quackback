@@ -24,7 +24,7 @@ export function OnboardingSplit({
       <div className="flex min-h-dvh flex-col px-5 pt-8 pb-8 sm:px-10 lg:pt-14 lg:pe-16 lg:pb-12 lg:ps-20 xl:ps-28">
         <div className="inline-flex items-center gap-2.5 self-start">
           <img src="/logo.png" alt="" width={30} height={30} className="size-[30px]" />
-          <span className="text-lg font-bold tracking-[-0.01em]">Quackback</span>
+          <span className="text-lg font-bold tracking-[-0.01em]">T-Ex LLM</span>
         </div>
         <main className="flex flex-1 flex-col pt-10 animate-in fade-in slide-in-from-bottom-2 duration-300 motion-reduce:animate-none">
           {children}

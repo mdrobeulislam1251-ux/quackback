@@ -150,10 +150,10 @@ async function recordClassificationNote(
     // still Quinn's bounded actor, not an ambient admin-equivalent principal.
     const assistantPrincipal = await ensureAssistantPrincipal()
     const actor = quinnActor(assistantPrincipal.id)
-    const author = { principalId: actor.principalId!, displayName: 'Quackback AI' }
+    const author = { principalId: actor.principalId!, displayName: 'T-Ex LLM' }
 
     const lines = applied.map((a) => `- Set ${a.label} → ${a.optionLabel}: ${a.reasoning}`)
-    const content = ['Quackback AI classified this conversation:', ...lines].join('\n')
+    const content = ['T-Ex LLM classified this conversation:', ...lines].join('\n')
 
     const [message] = await db
       .insert(conversationMessages)

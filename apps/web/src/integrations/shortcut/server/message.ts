@@ -31,7 +31,7 @@ export function buildShortcutStoryBody(
     '---',
     `**Submitted by:** ${author}`,
     `**Board:** ${post.boardSlug}`,
-    `[View in Quackback](${postUrl})`,
+    `[View in T-Ex LLM](${postUrl})`,
   ].join('\n')
 
   const title = truncate(post.title, 512)

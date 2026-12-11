@@ -161,7 +161,7 @@ export function StatusSyncConfig({
             <p className="text-xs text-muted-foreground">
               <FormattedMessage
                 id="admin.settings.integrations.statusSyncConfig.mapExternalStatusesTo"
-                defaultMessage="Map external statuses to Quackback statuses. Unmapped statuses are ignored."
+                defaultMessage="Map external statuses to T-Ex LLM statuses. Unmapped statuses are ignored."
               />
             </p>
           </div>

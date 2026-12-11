@@ -129,7 +129,7 @@ export const Route = createRootRouteWithContext<RouterContext>()({
         content: 'width=device-width, initial-scale=1, viewport-fit=cover',
       },
       {
-        title: 'Quackback',
+        title: 'T-Ex LLM',
       },
       {
         name: 'description',

@@ -7,7 +7,7 @@ const settings = (favicon: string | null, logo: string | null) => ({
 })
 
 describe('pageIconHref', () => {
-  describe("Quackback's own pages keep the Quackback icon", () => {
+  describe("T-Ex LLM's own pages keep the T-Ex LLM icon", () => {
     it.each([
       '/admin',
       '/admin/inbox',

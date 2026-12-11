@@ -20,7 +20,7 @@ export const stripeSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.stripe.setup.step2',
       defaultMessage:
-        'Paste the API key below and click <b>Save</b>. Quackback will verify the connection.',
+        'Paste the API key below and click <b>Save</b>. T-Ex LLM will verify the connection.',
     },
     {
       id: 'admin.integrationProviders.stripe.setup.step3',

@@ -60,7 +60,7 @@ export function AskComposer({
   }, [query, first])
   const placeholder = intl.formatMessage({
     id: 'ask.composer.search',
-    defaultMessage: 'Search Quackback',
+    defaultMessage: 'Search T-Ex LLM',
   })
   const empty = !loading && !canSubmit && !!text && results.length === 0 && records.length === 0
 

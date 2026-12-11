@@ -74,7 +74,7 @@ test.describe('widget identity: config, SDK and sessions', () => {
       expect(res.headers()['content-type']).toMatch(/javascript/)
       expect(res.headers()['vary']).toMatch(/Accept-Encoding/i)
       expect(res.headers()['cache-control']).toMatch(/max-age=\d+/)
-      expect(await res.text()).toContain('Quackback')
+      expect(await res.text()).toContain('T-Ex LLM')
     }
   )
 

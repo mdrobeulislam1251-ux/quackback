@@ -62,7 +62,7 @@ describe('assistantConfigSchema', () => {
     expect(assistantConfigSchema.parse(DEFAULT_ASSISTANT_CONFIG)).toEqual({
       version: 4,
       identity: {
-        name: 'Quackback AI',
+        name: 'T-Ex LLM',
         avatarUrl: null,
       },
       agents: {
@@ -460,15 +460,15 @@ describe('v3 per-agent sub-config', () => {
 
 describe('assistant display name fallback', () => {
   it('maps the former default name to the product name and keeps any other name', () => {
-    expect(displayAssistantName('Quinn')).toBe('Quackback AI')
-    expect(displayAssistantName(' Quinn ')).toBe('Quackback AI')
-    expect(displayAssistantName('Quackback AI')).toBe('Quackback AI')
+    expect(displayAssistantName('Quinn')).toBe('T-Ex LLM')
+    expect(displayAssistantName(' Quinn ')).toBe('T-Ex LLM')
+    expect(displayAssistantName('T-Ex LLM')).toBe('T-Ex LLM')
     expect(displayAssistantName('Quinn Two')).toBe('Quinn Two')
   })
 
   it('applies to a stored config when it is parsed and when it is normalized', () => {
     const stored = { ...DEFAULT_ASSISTANT_CONFIG, identity: { name: 'Quinn', avatarUrl: null } }
-    expect(assistantConfigSchema.parse(stored).identity.name).toBe('Quackback AI')
-    expect(normalizeAssistantConfig(stored).identity.name).toBe('Quackback AI')
+    expect(assistantConfigSchema.parse(stored).identity.name).toBe('T-Ex LLM')
+    expect(normalizeAssistantConfig(stored).identity.name).toBe('T-Ex LLM')
   })
 })

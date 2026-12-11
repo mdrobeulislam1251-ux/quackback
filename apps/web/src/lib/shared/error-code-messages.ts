@@ -23,7 +23,7 @@ export const ERROR_CODE_MESSAGES = {
   },
   CLOUD_UNAVAILABLE: {
     id: 'admin.shell.errorNotice.code.cloudUnavailable',
-    defaultMessage: 'Quackback Cloud is temporarily unavailable. Please try again.',
+    defaultMessage: 'T-Ex LLM Cloud is temporarily unavailable. Please try again.',
   },
   DOMAIN_NOT_PUBLIC: {
     id: 'admin.shell.errorNotice.code.domainNotPublic',

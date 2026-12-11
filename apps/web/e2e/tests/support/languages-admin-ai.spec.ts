@@ -54,7 +54,7 @@ async function expectReads(
   }
 }
 
-test.describe('Quackback AI in the teammate language', () => {
+test.describe('T-Ex LLM in the teammate language', () => {
   for (const locale of LOCALES) {
     test(
       `LANG-ADMIN-AI-1-${locale} Training's documents, websites and Q&A read in ${locale}; a Q&A is added and a false PDF is refused in words`,

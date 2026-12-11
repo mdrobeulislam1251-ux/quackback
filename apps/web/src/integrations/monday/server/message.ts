@@ -31,7 +31,7 @@ export function buildMondayItem(
     '',
     content,
     '',
-    `View in Quackback: ${postUrl}`,
+    `View in T-Ex LLM: ${postUrl}`,
   ].join('\n')
 
   return { name: post.title, updateBody }

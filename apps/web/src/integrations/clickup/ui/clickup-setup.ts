@@ -22,7 +22,7 @@ export const clickupSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.clickup.setup.step1',
       defaultMessage:
-        'Click <b>Connect ClickUp</b> to authorize Quackback to create tasks in your ClickUp workspace.',
+        'Click <b>Connect ClickUp</b> to authorize T-Ex LLM to create tasks in your ClickUp workspace.',
     },
     {
       id: 'admin.integrationProviders.clickup.setup.step2',

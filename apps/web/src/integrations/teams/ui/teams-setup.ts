@@ -19,12 +19,12 @@ export const teamsSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.teams.setup.step1',
       defaultMessage:
-        'Register Quackback in your Azure AD workspace and add the Teams bot permissions.',
+        'Register T-Ex LLM in your Azure AD workspace and add the Teams bot permissions.',
     },
     {
       id: 'admin.integrationProviders.teams.setup.step2',
       defaultMessage:
-        'Click <b>Connect Teams</b> to authorize Quackback to post to your Teams channels.',
+        'Click <b>Connect Teams</b> to authorize T-Ex LLM to post to your Teams channels.',
     },
     {
       id: 'admin.integrationProviders.teams.setup.step3',

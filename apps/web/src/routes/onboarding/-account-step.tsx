@@ -89,8 +89,8 @@ function AccountFrame({
   useSetupTitle(
     intl.formatMessage(
       purpose === 'create'
-        ? { id: 'onboarding.title.account', defaultMessage: 'Create your account · Quackback' }
-        : { id: 'onboarding.title.signIn', defaultMessage: 'Sign in · Quackback' }
+        ? { id: 'onboarding.title.account', defaultMessage: 'Create your account · T-Ex LLM' }
+        : { id: 'onboarding.title.signIn', defaultMessage: 'Sign in · T-Ex LLM' }
     )
   )
   return (
@@ -478,7 +478,7 @@ function FirstAdminStep({ offerSignIn, onSignIn }: { offerSignIn: boolean; onSig
         <OnboardingHeading>
           <FormattedMessage
             id="onboarding.account.firstAdmin.title"
-            defaultMessage="Welcome to {br}Quackback"
+            defaultMessage="Welcome to {br}T-Ex LLM"
             values={{ br: <br /> }}
           />
         </OnboardingHeading>
@@ -736,7 +736,7 @@ function MethodsStep({
         <OnboardingHeading>
           <FormattedMessage
             id="onboarding.account.firstAdmin.title"
-            defaultMessage="Welcome to {br}Quackback"
+            defaultMessage="Welcome to {br}T-Ex LLM"
             values={{ br: <br /> }}
           />
         </OnboardingHeading>
@@ -827,7 +827,7 @@ function SsoStep() {
       <OnboardingHeading>
         <FormattedMessage
           id="onboarding.account.firstAdmin.title"
-          defaultMessage="Welcome to {br}Quackback"
+          defaultMessage="Welcome to {br}T-Ex LLM"
           values={{ br: <br /> }}
         />
       </OnboardingHeading>

@@ -34,7 +34,7 @@ export const Route = createFileRoute('/_portal/roadmap/')({
 
     return {
       firstRoadmapId: roadmaps[0]?.id ?? null,
-      workspaceName: settings?.name ?? 'Quackback',
+      workspaceName: settings?.name ?? 'T-Ex LLM',
       canonicalUrl: pageCanonical('roadmap', '/roadmap', context),
       userRole: userRole ?? null,
     }

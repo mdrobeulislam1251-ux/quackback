@@ -77,7 +77,7 @@ export type AssistantConfigFallbackReason = 'invalid_assistant_config'
 
 export interface AssistantRuntimeConfigState extends AssistantConfigState {
   workspaceName: string
-  /** The workspace's main language: Quackback AI answers in it when it cannot tell the question's. */
+  /** The workspace's main language: T-Ex LLM answers in it when it cannot tell the question's. */
   mainLanguage: string
   configFallbackReason?: AssistantConfigFallbackReason
 }

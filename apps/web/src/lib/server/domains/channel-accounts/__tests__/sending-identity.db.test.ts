@@ -233,7 +233,7 @@ describe.skipIf(!fixture.available)('sending-identity (real DB, rolled back)', (
   beforeEach(async () => {
     await fixture.begin()
     vi.stubEnv('EMAIL_SES_REGION', REGION)
-    vi.stubEnv('EMAIL_FROM', 'Quackback <notifications@mail.platform.test>')
+    vi.stubEnv('EMAIL_FROM', 'T-Ex LLM <notifications@mail.platform.test>')
     vi.stubEnv('EMAIL_INBOUND_DOMAIN', 'mail.platform.test')
     createIdentity.mockReset().mockResolvedValue(madeIt({ dkimStatus: 'PENDING' }))
     logged.length = 0

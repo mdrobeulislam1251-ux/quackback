@@ -172,10 +172,10 @@ describe('Help Center domains and languages autosave', () => {
   describe('protected terms', () => {
     it('saves the trimmed, non-empty lines on blur', async () => {
       renderTab()
-      typeAndBlur(screen.getByLabelText('Never translate'), ' Quackback \n\nAPI\n')
+      typeAndBlur(screen.getByLabelText('Never translate'), ' T-Ex LLM \n\nAPI\n')
       await waitFor(() => expect(fns.updateAutoTranslate).toHaveBeenCalledTimes(1))
       expect(fns.updateAutoTranslate).toHaveBeenCalledWith({
-        data: { protectedTerms: ['Quackback', 'API'] },
+        data: { protectedTerms: ['T-Ex LLM', 'API'] },
       })
     })
 

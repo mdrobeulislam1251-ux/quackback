@@ -40,7 +40,7 @@ export function PasswordResetEmail({
   const { t } = i18n
   return (
     <EmailLayout
-      preview={t(M.subjectNamed, { workspace: workspaceName?.trim() || 'Quackback' })}
+      preview={t(M.subjectNamed, { workspace: workspaceName?.trim() || 'T-Ex LLM' })}
       logoUrl={logoUrl}
       i18n={i18n}
     >

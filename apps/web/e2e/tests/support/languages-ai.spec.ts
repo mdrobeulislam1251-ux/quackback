@@ -38,7 +38,7 @@ test.describe(
     })
 
     test(
-      'LANG-AI-1 Quackback AI in the widget is told Brazilian Portuguese, then Thai, as the main language changes',
+      'LANG-AI-1 T-Ex LLM in the widget is told Brazilian Portuguese, then Thai, as the main language changes',
       { tag: '@core' },
       async ({ page, marker }) => {
         for (const [main, name] of [

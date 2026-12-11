@@ -471,8 +471,7 @@ function RuleRow({
         <p className="text-[11px] text-muted-foreground">
           {intl.formatMessage({
             id: 'automation.condition.aiHint',
-            defaultMessage:
-              'Classified by Quackback AI when conversations settle. Requires Inbox AI.',
+            defaultMessage: 'Classified by T-Ex LLM when conversations settle. Requires Inbox AI.',
           })}
         </p>
       )}

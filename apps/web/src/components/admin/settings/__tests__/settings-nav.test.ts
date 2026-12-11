@@ -60,7 +60,7 @@ describe('buildNavSections', () => {
         .find((s) => s.label === 'AI & Automation')!
         .items.map((i) => [i.label, 'to' in i ? i.to : undefined])
     ).toEqual([
-      ['Quackback AI', undefined],
+      ['T-Ex LLM', undefined],
       ['Workflows', '/admin/settings/workflows'],
     ])
     const ai = sections.find((s) => s.label === 'AI & Automation')!.items[0]!
@@ -77,7 +77,7 @@ describe('buildNavSections', () => {
 
   it('leaves Workflows out while the Support inbox is off, and keeps the other rows', () => {
     const labels = itemLabels(buildNavSections({ supportInbox: false }), 'AI & Automation')
-    expect(labels).toEqual(['Quackback AI'])
+    expect(labels).toEqual(['T-Ex LLM'])
   })
 
   it('Modules lists Feedback & Roadmaps as a group of its own pages, with no hub row', () => {

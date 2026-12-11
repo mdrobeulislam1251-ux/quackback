@@ -24,7 +24,7 @@ const WebsitesView = lazy(() => loadLibraries().then((m) => ({ default: m.Websit
 const SnippetsView = lazy(() => loadLibraries().then((m) => ({ default: m.SnippetsView })))
 
 export const Route = createFileRoute('/admin/settings/ai_/training')({
-  head: adminPageHead('Quackback AI training'),
+  head: adminPageHead('T-Ex LLM training'),
   beforeLoad: ({ context }) => {
     assertSettingsPageAccess(context.permissions, '/admin/settings/ai/training')
   },

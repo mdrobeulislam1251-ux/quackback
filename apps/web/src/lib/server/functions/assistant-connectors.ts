@@ -23,7 +23,7 @@ async function loadBuiltinConnector(): Promise<BuiltinConnectorDTO> {
   const specs = await resolveToolSpecs()
   return {
     id: 'quackback',
-    name: 'Quackback',
+    name: 'T-Ex LLM',
     builtin: true,
     tools: specs
       .filter((spec) => spec.risk !== 'control')

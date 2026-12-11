@@ -82,7 +82,7 @@ function SearchPaletteDialogView({ open, onOpenChange, returnFocus }: SearchPale
   }))
   const title = intl.formatMessage({
     id: 'ask.composer.search',
-    defaultMessage: 'Search Quackback',
+    defaultMessage: 'Search T-Ex LLM',
   })
   // Opening a result moves focus to the new page, not back to where Ctrl+K was pressed.
   const navigated = useRef(false)

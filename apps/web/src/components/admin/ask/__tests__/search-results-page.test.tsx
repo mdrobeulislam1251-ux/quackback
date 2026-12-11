@@ -115,7 +115,7 @@ it('pages forward and back', async () => {
 
 it('searches again from its own box', () => {
   mount({ query: 'refund' })
-  const box = screen.getByRole('searchbox', { name: 'Search Quackback' })
+  const box = screen.getByRole('searchbox', { name: 'Search T-Ex LLM' })
   fireEvent.change(box, { target: { value: 'invoice' } })
   fireEvent.submit(box.closest('form')!)
   expect(state.navigations).toEqual(['/admin/search?q=invoice'])

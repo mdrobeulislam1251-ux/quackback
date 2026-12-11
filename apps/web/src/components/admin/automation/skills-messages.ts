@@ -24,7 +24,7 @@ export const SKILLS_MESSAGES = {
   add: { id: 'automation.skills.add', defaultMessage: 'New skill' },
   description: {
     id: 'automation.skills.description',
-    defaultMessage: 'Procedures Quackback AI follows for specific situations.',
+    defaultMessage: 'Procedures T-Ex LLM follows for specific situations.',
   },
   loading: { id: 'automation.skills.loading', defaultMessage: 'Loading skills…' },
   loadError: { id: 'automation.skills.loadError', defaultMessage: 'Could not load skills.' },
@@ -39,7 +39,7 @@ export const SKILLS_MESSAGES = {
   whenHint: {
     id: 'automation.skills.whenHint',
     defaultMessage:
-      'Always visible to Quackback AI. Keep it to one line; it decides when the skill loads.',
+      'Always visible to T-Ex LLM. Keep it to one line; it decides when the skill loads.',
   },
   instructionsHint: {
     id: 'automation.skills.instructionsHint',

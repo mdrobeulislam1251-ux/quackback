@@ -577,7 +577,7 @@ describe('UserDetailsCard profile sync', () => {
     expect(syncBox()).toBeChecked()
     expect(
       screen.getByText(
-        'Keeps profiles in step with your provider. Names or pictures someone changed in Quackback are kept.'
+        'Keeps profiles in step with your provider. Names or pictures someone changed in T-Ex LLM are kept.'
       )
     ).toBeInTheDocument()
     save()
@@ -648,7 +648,7 @@ describe('UserDetailsCard always open', () => {
     renderCard(makeProvider({ claimMapping: null }))
     expect(screen.getByRole('heading', { name: 'Profile' })).toBeInTheDocument()
     expect(
-      screen.getByText('What Quackback takes from Acme ID for each person.')
+      screen.getByText('What T-Ex LLM takes from Acme ID for each person.')
     ).toBeInTheDocument()
     expect(screen.queryByRole('heading', { name: 'User details' })).not.toBeInTheDocument()
     expect(screen.queryByRole('button', { name: 'Customize' })).not.toBeInTheDocument()

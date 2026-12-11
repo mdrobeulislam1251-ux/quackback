@@ -9,7 +9,7 @@ import {
   getWorkspaceSecretKey,
 } from '@/lib/server/workspaces/workspace-context'
 
-const CLOUD_UNAVAILABLE_MESSAGE = 'Quackback Cloud is temporarily unavailable. Please try again.'
+const CLOUD_UNAVAILABLE_MESSAGE = 'T-Ex LLM Cloud is temporarily unavailable. Please try again.'
 
 export class ControlPlaneUnavailableError extends Error {
   readonly safeToShow = true

@@ -23,7 +23,7 @@ export const mondaySetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.monday.setup.step2',
       defaultMessage:
-        'Click <b>Connect Monday.com</b> to authorize Quackback with your Monday.com workspace.',
+        'Click <b>Connect Monday.com</b> to authorize T-Ex LLM with your Monday.com workspace.',
     },
     {
       id: 'admin.integrationProviders.monday.setup.step3',

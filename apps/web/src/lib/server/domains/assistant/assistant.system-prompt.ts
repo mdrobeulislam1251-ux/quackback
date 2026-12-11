@@ -218,7 +218,7 @@ export function buildAssistantRoleProfile(
 
   switch (role) {
     case 'customer_support': {
-      const assistantName = normalizeSystemValue(input.config.identity.name, 'Quackback AI', 80)
+      const assistantName = normalizeSystemValue(input.config.identity.name, 'T-Ex LLM', 80)
       const workspaceName = normalizeSystemValue(input.workspaceName, 'this workspace', 160)
       const humanSupport =
         input.handoffEnabled === false

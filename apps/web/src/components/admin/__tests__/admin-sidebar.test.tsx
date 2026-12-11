@@ -477,7 +477,7 @@ describe('AdminSidebar rail', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Open menu' }))
     const title = await screen.findByRole('dialog')
     expect(title.textContent).toContain('Acme Feedback')
-    expect(title.textContent).not.toContain('Quackback')
+    expect(title.textContent).not.toContain('T-Ex LLM')
   })
 
   it('lists Home first in the mobile menu', async () => {

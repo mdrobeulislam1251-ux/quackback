@@ -114,7 +114,7 @@ function vscodeConfig(url: string) {
         {
           type: 'promptString',
           id: 'quackback-api-key',
-          description: 'Quackback API key (qb_...)',
+          description: 'T-Ex LLM API key (qb_...)',
           password: true,
         },
       ],

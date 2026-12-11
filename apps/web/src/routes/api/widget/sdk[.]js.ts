@@ -70,7 +70,7 @@ export const Route = createFileRoute('/api/widget/sdk.js')({
         ])
         if (!enabled) {
           return jsResponse(
-            '/* Quackback widget is disabled */ console.warn("Quackback: Widget is disabled for this workspace.");',
+            '/* T-Ex LLM widget is disabled */ console.warn("T-Ex LLM: Widget is disabled for this workspace.");',
             60,
             acceptEncoding
           )

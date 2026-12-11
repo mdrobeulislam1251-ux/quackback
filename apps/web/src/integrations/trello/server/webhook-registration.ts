@@ -82,7 +82,7 @@ export async function registerTrelloWebhook(
     key: apiKey,
     callbackURL: callbackUrl,
     idModel: boardId,
-    description: 'Quackback status sync',
+    description: 'T-Ex LLM status sync',
   })
   const response = await trelloFetch(
     `${TRELLO_API}/tokens/${encodeURIComponent(token)}/webhooks?${params}`,

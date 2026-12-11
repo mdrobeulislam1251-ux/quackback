@@ -103,7 +103,7 @@ export async function runApiImport(options: ApiImportOptions): Promise<ImportRes
   const { data } = options
 
   if (options.dryRun) {
-    progress.info('[DRY RUN] Skipping Quackback API calls')
+    progress.info('[DRY RUN] Skipping T-Ex LLM API calls')
     logDryRunSummary(data, progress)
     result.duration = Date.now() - startTime
     progress.summary(result)

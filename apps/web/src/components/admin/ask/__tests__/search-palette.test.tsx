@@ -77,7 +77,7 @@ function mount() {
     </QueryClientProvider>
   )
 }
-const palette = () => screen.queryByRole('combobox', { name: 'Search Quackback' })
+const palette = () => screen.queryByRole('combobox', { name: 'Search T-Ex LLM' })
 
 beforeEach(() => {
   state.pathname = '/admin'
@@ -90,14 +90,14 @@ afterEach(cleanup)
 it('offers the Launch plan page only while the plan shows', async () => {
   mount()
   fireEvent.keyDown(window, { key: 'k', ctrlKey: true })
-  const input = await screen.findByRole('combobox', { name: 'Search Quackback' })
+  const input = await screen.findByRole('combobox', { name: 'Search T-Ex LLM' })
   fireEvent.change(input, { target: { value: 'launch plan' } })
   await waitFor(() => expect(screen.queryByRole('option', { name: /Launch plan/ })).toBeNull())
   cleanup()
   state.launchPlan = true
   mount()
   fireEvent.keyDown(window, { key: 'k', ctrlKey: true })
-  const again = await screen.findByRole('combobox', { name: 'Search Quackback' })
+  const again = await screen.findByRole('combobox', { name: 'Search T-Ex LLM' })
   fireEvent.change(again, { target: { value: 'launch plan' } })
   expect(await screen.findByRole('option', { name: /Launch plan/ })).toBeTruthy()
 })
@@ -105,7 +105,7 @@ it('offers the Launch plan page only while the plan shows', async () => {
 it('searches pages and records of every kind with no AI and never asks Copilot', async () => {
   mount()
   fireEvent.keyDown(window, { key: 'k', ctrlKey: true })
-  const input = await screen.findByRole('combobox', { name: 'Search Quackback' })
+  const input = await screen.findByRole('combobox', { name: 'Search T-Ex LLM' })
   fireEvent.change(input, { target: { value: 'refund' } })
   const company = await screen.findByRole('option', { name: /Refund Co/ })
   const post = screen.getByRole('option', { name: /Refund policy idea/ })
@@ -122,7 +122,7 @@ it('searches pages and records of every kind with no AI and never asks Copilot',
 it('opens the results page when Enter is pressed on a query', async () => {
   mount()
   fireEvent.keyDown(window, { key: 'k', ctrlKey: true })
-  const input = await screen.findByRole('combobox', { name: 'Search Quackback' })
+  const input = await screen.findByRole('combobox', { name: 'Search T-Ex LLM' })
   fireEvent.change(input, { target: { value: 'refund policy' } })
   fireEvent.keyDown(input, { key: 'Enter' })
   expect(state.navigations).toEqual(['/admin/search?q=refund%20policy'])
@@ -131,7 +131,7 @@ it('opens the results page when Enter is pressed on a query', async () => {
 it('toggles with Ctrl+K and opens from the Search row', async () => {
   mount()
   fireEvent.click(screen.getAllByRole('button', { name: 'Search' })[0]!)
-  expect(await screen.findByRole('combobox', { name: 'Search Quackback' })).toBeTruthy()
+  expect(await screen.findByRole('combobox', { name: 'Search T-Ex LLM' })).toBeTruthy()
   fireEvent.keyDown(window, { key: 'k', ctrlKey: true })
   await waitFor(() => expect(palette()).toBeNull())
 })
@@ -152,7 +152,7 @@ it('leaves Ctrl+K to a handler that already took it, and to the Inbox command ba
   await act(async () => new Promise((resolve) => setTimeout(resolve, 50)))
   expect(palette()).toBeNull()
   fireEvent.click(screen.getAllByRole('button', { name: 'Search' })[0]!)
-  expect(await screen.findByRole('combobox', { name: 'Search Quackback' })).toBeTruthy()
+  expect(await screen.findByRole('combobox', { name: 'Search T-Ex LLM' })).toBeTruthy()
 })
 
 it('marks only the sidebar row as the tour stop', () => {

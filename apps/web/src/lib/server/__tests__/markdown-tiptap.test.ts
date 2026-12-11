@@ -259,7 +259,7 @@ describe('contentJsonToMarkdown', () => {
     expect(result).toContain('https://youtu.be/abc')
   })
 
-  test('keeps images when they coexist with emoji and Quackback embeds', () => {
+  test('keeps images when they coexist with emoji and T-Ex LLM embeds', () => {
     const doc = {
       type: 'doc' as const,
       content: [

@@ -96,7 +96,7 @@ describe('navSectionsFor', () => {
         .find((s) => s.label === 'AI & Automation')
         ?.items.flatMap((item) => ('pages' in item ? item.pages.map((page) => page.to) : []))
     for (const permission of [PERMISSIONS.AI_CUSTOMER_MANAGE, PERMISSIONS.AI_TEAMMATE_MANAGE]) {
-      expect(labels(only(permission), 'AI & Automation')).toEqual(['Quackback AI'])
+      expect(labels(only(permission), 'AI & Automation')).toEqual(['T-Ex LLM'])
       expect(tabs(only(permission))).toEqual([
         '/admin/settings/ai/setup',
         '/admin/settings/ai/training',
@@ -208,7 +208,7 @@ describe('firstSettingsPath', () => {
     expect(first(contributor)).toBe('/admin/settings/members')
   })
 
-  it('opens Quackback AI Setup for a role with only one AI permission', () => {
+  it('opens T-Ex LLM Setup for a role with only one AI permission', () => {
     expect(first(new Set([PERMISSIONS.AI_CUSTOMER_MANAGE]))).toBe('/admin/settings/ai/setup')
     expect(first(new Set([PERMISSIONS.AI_TEAMMATE_MANAGE]))).toBe('/admin/settings/ai/setup')
   })

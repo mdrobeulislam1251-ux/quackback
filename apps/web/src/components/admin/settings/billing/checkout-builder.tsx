@@ -433,14 +433,14 @@ function BrandingAddOnRow(props: {
           <label htmlFor={boxId} className="block cursor-pointer text-[13px] font-medium">
             <FormattedMessage
               id="admin.settings.workspace.checkoutBuilder.removeQuackbackBranding"
-              defaultMessage="Remove Quackback branding"
+              defaultMessage="Remove T-Ex LLM branding"
             />
           </label>
           <div className="text-[12px] text-muted-foreground">
             <FormattedMessage
               id="admin.settings.workspace.checkoutBuilder.hideBranding"
               defaultMessage={
-                'Hide "Powered by Quackback" on the portal, widget, and emails. Billed with your plan on the same {period, select, annual {yearly} other {monthly}} cycle.'
+                'Hide "Powered by T-Ex LLM" on the portal, widget, and emails. Billed with your plan on the same {period, select, annual {yearly} other {monthly}} cycle.'
               }
               values={{ period: props.period }}
             />

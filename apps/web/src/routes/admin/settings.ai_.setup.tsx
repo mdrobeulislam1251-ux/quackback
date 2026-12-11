@@ -16,7 +16,7 @@ import { adminPageHead } from '@/lib/client/admin-head'
 import { seedAdminAreas } from '@/lib/shared/i18n'
 
 export const Route = createFileRoute('/admin/settings/ai_/setup')({
-  head: adminPageHead('Quackback AI setup'),
+  head: adminPageHead('T-Ex LLM setup'),
   beforeLoad: ({ context }) => {
     assertSettingsPageAccess(context.permissions, '/admin/settings/ai/setup')
   },

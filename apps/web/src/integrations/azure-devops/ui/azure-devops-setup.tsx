@@ -26,7 +26,7 @@ export const azureDevopsSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.azureDevOps.setup.step2',
       defaultMessage:
-        'Enter your organization URL and PAT below, then click <b>Connect</b>. Quackback will verify access to your organization.',
+        'Enter your organization URL and PAT below, then click <b>Connect</b>. T-Ex LLM will verify access to your organization.',
     },
     {
       id: 'admin.integrationProviders.azureDevOps.setup.step3',

@@ -182,7 +182,7 @@ describe.skipIf(!fixture.available)('resolveSender (real DB, rolled back)', () =
   beforeEach(async () => {
     await fixture.begin()
     vi.stubEnv('QUACKBACK_TENANCY', 'pooled')
-    vi.stubEnv('EMAIL_FROM', 'Quackback <notifications@mail.platform.test>')
+    vi.stubEnv('EMAIL_FROM', 'T-Ex LLM <notifications@mail.platform.test>')
     vi.stubEnv('EMAIL_INBOUND_DOMAIN', 'mail.platform.test')
   })
   afterEach(async () => {

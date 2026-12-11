@@ -119,7 +119,7 @@ describe.skipIf(!fixture.available)('sending-domain isolation (real DB, rolled b
     await fixture.begin()
     // A fleet: more than one workspace behind one provider account.
     vi.stubEnv('QUACKBACK_TENANCY', 'pooled')
-    vi.stubEnv('EMAIL_FROM', 'Quackback <notifications@mail.platform.test>')
+    vi.stubEnv('EMAIL_FROM', 'T-Ex LLM <notifications@mail.platform.test>')
     vi.stubEnv('EMAIL_INBOUND_DOMAIN', 'mail.platform.test')
   })
   afterEach(async () => {

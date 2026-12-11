@@ -13,7 +13,7 @@ describe('SDK_VERSION', () => {
     expect(SDK_VERSION).toBe(pkg.version)
   })
 
-  it('is exposed on the Quackback singleton', () => {
+  it('is exposed on the T-Ex LLM singleton', () => {
     expect(Quackback.version).toBe(SDK_VERSION)
   })
 })

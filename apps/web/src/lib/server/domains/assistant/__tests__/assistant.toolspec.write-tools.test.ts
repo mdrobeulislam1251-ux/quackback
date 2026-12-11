@@ -585,7 +585,7 @@ describe('capture_feedback', () => {
         agentPrincipalId: 'principal_assistant',
         agent: expect.objectContaining({
           principalId: 'principal_assistant',
-          displayName: 'Quackback AI',
+          displayName: 'T-Ex LLM',
         }),
       })
     )
@@ -712,7 +712,7 @@ describe('share_post', () => {
         agentActor: expect.objectContaining({ principalType: 'service' }),
         agent: expect.objectContaining({
           principalId: 'principal_assistant',
-          displayName: 'Quackback AI',
+          displayName: 'T-Ex LLM',
         }),
       })
     )

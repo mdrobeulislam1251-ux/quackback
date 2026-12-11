@@ -49,7 +49,7 @@ describe('loadAuthors', () => {
       }),
     ])
     const authors = await loadAuthors(['principal_assistant' as never])
-    expect(authors.get('principal_assistant' as never)?.displayName).toBe('Quackback AI')
+    expect(authors.get('principal_assistant' as never)?.displayName).toBe('T-Ex LLM')
   })
 
   it('keeps the public name of a person or integration that is not the assistant', async () => {

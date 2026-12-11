@@ -15,8 +15,8 @@ describe('SECTION_NAV_ITEMS', () => {
     expect(item('changelog').icon).toBe(ENTITY_ICONS.changelog)
   })
 
-  it('names the assistant section Quackback AI', () => {
-    expect(item('ai').label.defaultMessage).toBe('Quackback AI')
+  it('names the assistant section T-Ex LLM', () => {
+    expect(item('ai').label.defaultMessage).toBe('T-Ex LLM')
   })
 })
 

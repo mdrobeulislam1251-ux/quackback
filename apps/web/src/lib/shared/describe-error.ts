@@ -46,7 +46,7 @@ export const ERROR_NOTICE_MESSAGES = {
   },
   updatedTitle: {
     id: 'admin.shell.errorNotice.updatedTitle',
-    defaultMessage: 'Quackback was updated',
+    defaultMessage: 'T-Ex LLM was updated',
   },
   updatedDescription: {
     id: 'admin.shell.errorNotice.updatedDescription',

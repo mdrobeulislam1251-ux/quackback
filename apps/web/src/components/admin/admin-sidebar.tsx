@@ -384,7 +384,7 @@ export function AdminSidebar({
   // PortalBrandMark uses); fall back to the Quackback mark when none is set.
   const branding = (settings as { brandingData?: SettingsBrandingData } | undefined)?.brandingData
   const orgLogo = branding?.logoUrl ?? branding?.headerLogoUrl ?? '/logo.png'
-  const orgName = branding?.name ?? 'Quackback'
+  const orgName = branding?.name ?? 'T-Ex LLM'
 
   const railItems = buildRailItems(flags, permissions)
   // Posts and comments waiting for review. Shown on Feedback when there are any.

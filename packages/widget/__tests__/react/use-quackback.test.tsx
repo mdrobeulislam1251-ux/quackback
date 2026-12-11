@@ -4,7 +4,7 @@ import { useQuackback } from '../../src/react/use-quackback'
 import Quackback from '../../src'
 
 describe('useQuackback', () => {
-  it('returns the Quackback singleton', () => {
+  it('returns the T-Ex LLM singleton', () => {
     const { result } = renderHook(() => useQuackback())
     expect(result.current).toBe(Quackback)
     expect(typeof result.current.open).toBe('function')

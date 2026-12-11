@@ -10,7 +10,7 @@ export const n8nSetup: ProviderSetup = {
   },
   summary: {
     id: 'admin.integrationProviders.n8n.setup.summary',
-    defaultMessage: 'Connect Quackback to your self-hosted n8n automation workflows.',
+    defaultMessage: 'Connect T-Ex LLM to your self-hosted n8n automation workflows.',
   },
   steps: [
     {
@@ -20,7 +20,7 @@ export const n8nSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.n8n.setup.step2',
       defaultMessage:
-        'Copy the production webhook URL and paste it below, then click <b>Save</b>. Quackback will send a test payload.',
+        'Copy the production webhook URL and paste it below, then click <b>Save</b>. T-Ex LLM will send a test payload.',
     },
     {
       id: 'admin.integrationProviders.n8n.setup.step3',

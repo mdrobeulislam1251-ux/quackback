@@ -544,7 +544,7 @@ export function WidgetShell({
                 <FormattedMessage
                   id="widget.shell.poweredBy"
                   defaultMessage="Powered by {brand}"
-                  values={{ brand: <span className="font-medium">Quackback</span> }}
+                  values={{ brand: <span className="font-medium">T-Ex LLM</span> }}
                 />
               </span>
             </a>

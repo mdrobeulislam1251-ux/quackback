@@ -3,7 +3,7 @@
  *
  * Pages a workspace's own customers visit (portal, help center, status,
  * changelog, the shared sign-in pages) carry the workspace's brand, often on
- * the workspace's own domain. Quackback's own pages, the ones the workspace's
+ * the workspace's own domain. T-Ex LLM's own pages, the ones the workspace's
  * team works in, carry Quackback's icon. Every page declares one icon, so a
  * client-side move between the two kinds swaps the tab icon too.
  */

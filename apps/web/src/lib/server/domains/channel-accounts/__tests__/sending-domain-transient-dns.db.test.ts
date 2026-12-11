@@ -213,7 +213,7 @@ describe.skipIf(!fixture.available)('sending domain checks on unanswered DNS', (
     vi.stubEnv('EMAIL_SES_REGION', 'eu-west-2')
     vi.stubEnv('EMAIL_SES_IDENTITY_ACCESS_KEY_ID', 'AKIAIDENT')
     vi.stubEnv('EMAIL_SES_IDENTITY_SECRET_ACCESS_KEY', 'ident-secret')
-    vi.stubEnv('EMAIL_FROM', 'Quackback <notifications@mail.platform.test>')
+    vi.stubEnv('EMAIL_FROM', 'T-Ex LLM <notifications@mail.platform.test>')
     vi.stubEnv('EMAIL_INBOUND_DOMAIN', 'mail.platform.test')
     providerState.clear()
     zone.clear()

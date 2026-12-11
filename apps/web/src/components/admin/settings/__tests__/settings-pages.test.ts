@@ -44,7 +44,7 @@ describe('settings page registry', () => {
       expect(SETTINGS_PAGE_ICONS[path as SettingsPagePath], path).toBeTruthy()
   })
 
-  it('maps the Quackback AI tabs and Workflows to message descriptors', () => {
+  it('maps the T-Ex LLM tabs and Workflows to message descriptors', () => {
     expect(Object.keys(AUTOMATION_PAGES)).toEqual([
       '/admin/settings/ai/setup',
       '/admin/settings/ai/training',
@@ -56,7 +56,7 @@ describe('settings page registry', () => {
       id: 'automation.nav.setup',
       defaultMessage: 'Setup',
     })
-    expect(SETTINGS_PAGES['/admin/settings/ai'].label).toBe('Quackback AI')
+    expect(SETTINGS_PAGES['/admin/settings/ai'].label).toBe('T-Ex LLM')
   })
 
   it('throws for a path that is not registered', () => {

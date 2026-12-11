@@ -1,6 +1,6 @@
 import { FormattedMessage } from 'react-intl'
 
-/** The "Powered by Quackback" badge under the portal's filter panel. */
+/** The "Powered by T-Ex LLM" badge under the portal's filter panel. */
 export function PortalPoweredBy({ workspaceSlug }: { workspaceSlug?: string }) {
   return (
     <div className="flex justify-center">
@@ -21,7 +21,7 @@ export function PortalPoweredBy({ workspaceSlug }: { workspaceSlug?: string }) {
             id="portal.feedback.sidebar.poweredBy"
             defaultMessage="Powered by {brand}"
             values={{
-              brand: <span className="font-semibold">Quackback</span>,
+              brand: <span className="font-semibold">T-Ex LLM</span>,
             }}
           />
         </span>

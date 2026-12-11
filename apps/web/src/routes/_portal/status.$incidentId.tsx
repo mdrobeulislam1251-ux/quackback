@@ -52,7 +52,7 @@ export const Route = createFileRoute('/_portal/status/$incidentId')({
     return {
       incidentId,
       incidentTitle: incident.title,
-      workspaceName: context.settings?.name ?? 'Quackback',
+      workspaceName: context.settings?.name ?? 'T-Ex LLM',
       canonicalUrl: pageCanonical('status', `/status/${incidentId}`, context),
       messages: await messagesPromise,
     }

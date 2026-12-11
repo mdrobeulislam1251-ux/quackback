@@ -31,7 +31,7 @@ export function buildGitHubIssueBody(
     `**Submitted by:** ${author}`,
     `**Board:** ${post.boardSlug}`,
     '',
-    `[View in Quackback](${postUrl})`,
+    `[View in T-Ex LLM](${postUrl})`,
   ].join('\n')
 
   return { title: post.title, body }

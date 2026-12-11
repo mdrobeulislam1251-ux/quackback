@@ -213,7 +213,7 @@ export function RecoveryCodesSection() {
                     downloadCodes(
                       intl.formatMessage({
                         id: 'admin.settings.workspace.recoveryCodesSection.fileHeading',
-                        defaultMessage: 'Quackback SSO recovery codes',
+                        defaultMessage: 'T-Ex LLM SSO recovery codes',
                       }),
                       revealedCodes
                     )

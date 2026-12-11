@@ -26,7 +26,7 @@ export function buildAzureDevOpsWorkItemBody(
     '<hr>',
     `<p><strong>Submitted by:</strong> ${escapeHtml(author)}</p>`,
     `<p><strong>Board:</strong> ${escapeHtml(post.boardSlug)}</p>`,
-    `<p><a href="${escapeHtml(postUrl)}">View in Quackback</a></p>`,
+    `<p><a href="${escapeHtml(postUrl)}">View in T-Ex LLM</a></p>`,
   ].join('\n')
 
   return { title: post.title, description }

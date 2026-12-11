@@ -2,7 +2,7 @@ import { createFileRoute, notFound } from '@tanstack/react-router'
 
 /**
  * The retired AI settings pages (Agent, Copilot, Skills, Connectors and a
- * connector's page) are tabs of Quackback AI now, and the module's own URL
+ * connector's page) are tabs of T-Ex LLM now, and the module's own URL
  * (/admin/settings/ai) has no page. One catch-all serves all of those URLs, so
  * the route tree every page loads carries one small route for them, not six.
  * Every other unknown settings path is still not found.

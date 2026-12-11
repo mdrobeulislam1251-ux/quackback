@@ -39,7 +39,7 @@ describe('VisitorMessageBubble', () => {
   })
 
   it.each([
-    ['Quackback AI', 'Quackback AI'],
+    ['T-Ex LLM', 'T-Ex LLM'],
     ['Acme ai', 'Acme ai'],
     ['Acme Ai', 'Acme Ai'],
     ['AcmeAI', 'AcmeAI'],

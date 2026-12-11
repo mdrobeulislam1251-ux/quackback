@@ -244,7 +244,7 @@ export const WORKFLOW_TEMPLATES: WorkflowTemplate[] = [
     },
     benefit: {
       id: 'admin.automation.templates.routeByIssueType.benefit',
-      defaultMessage: 'Quackback AI classifies, the workflow routes. The modern pattern.',
+      defaultMessage: 'T-Ex LLM classifies, the workflow routes. The modern pattern.',
     },
     categories: ['popular', 'routing'],
     icon: FunnelIcon,
@@ -689,7 +689,7 @@ export const WORKFLOW_TEMPLATES: WorkflowTemplate[] = [
     benefit: {
       id: 'admin.automation.templates.prioritizeByAiUrgency.benefit',
       defaultMessage:
-        'React when Quackback AI marks a conversation urgent, the signal that exists at intake.',
+        'React when T-Ex LLM marks a conversation urgent, the signal that exists at intake.',
     },
     categories: ['sla'],
     icon: SparklesIcon,

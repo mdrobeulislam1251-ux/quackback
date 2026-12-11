@@ -720,7 +720,7 @@ describe('migration preflight', () => {
   it('lists every problem in one readable error', () => {
     const err = new MigrationPreflightError(['first problem', 'second problem'])
     expect(err.message).toBe(
-      'The database is not ready for this version of Quackback; no migrations were applied.\n' +
+      'The database is not ready for this version of T-Ex LLM; no migrations were applied.\n' +
         '  - first problem\n' +
         '  - second problem'
     )

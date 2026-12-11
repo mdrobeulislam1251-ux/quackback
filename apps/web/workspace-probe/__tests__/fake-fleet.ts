@@ -522,7 +522,7 @@ export class FakeFleet {
             },
           },
           401,
-          { 'www-authenticate': 'Bearer realm="Quackback API"' }
+          { 'www-authenticate': 'Bearer realm="T-Ex LLM API"' }
         )
       }
       // Under `sharedApiKeys` the request is served by the LOCAL workspace, which

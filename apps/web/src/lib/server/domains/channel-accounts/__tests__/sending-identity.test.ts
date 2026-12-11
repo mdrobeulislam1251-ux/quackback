@@ -236,7 +236,7 @@ describe('the records a domain owner has to publish', () => {
 
 describe('domains that may never be claimed', () => {
   const env = {
-    EMAIL_FROM: 'Quackback <notifications@mail.platform.test>',
+    EMAIL_FROM: 'T-Ex LLM <notifications@mail.platform.test>',
     EMAIL_INBOUND_DOMAIN: 'inbound.platform.test',
   }
 

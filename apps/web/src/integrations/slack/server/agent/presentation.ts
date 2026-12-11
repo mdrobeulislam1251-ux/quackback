@@ -213,7 +213,7 @@ export function buildProposalBlocks(
     { type: 'section', text: { type: 'mrkdwn', text: escapeSlack(action.summary).slice(0, 2800) } },
     {
       type: 'context',
-      elements: [{ type: 'mrkdwn', text: 'Proposed by Quackback · needs a teammate’s approval' }],
+      elements: [{ type: 'mrkdwn', text: 'Proposed by T-Ex LLM · needs a teammate’s approval' }],
     },
     {
       type: 'actions',

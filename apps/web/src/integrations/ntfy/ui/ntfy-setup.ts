@@ -22,7 +22,7 @@ export const ntfySetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.ntfy.setup.step2',
       defaultMessage:
-        'Paste the topic URL below. If your topic is protected, add an access token too. Click <b>Save</b>. Quackback will send a test notification to verify the channel.',
+        'Paste the topic URL below. If your topic is protected, add an access token too. Click <b>Save</b>. T-Ex LLM will send a test notification to verify the channel.',
     },
     {
       id: 'admin.integrationProviders.ntfy.setup.step3',

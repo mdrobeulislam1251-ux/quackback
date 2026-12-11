@@ -107,7 +107,7 @@ describe.skipIf(!fixture.available)('sending row token on a domain added by name
   beforeEach(async () => {
     await fixture.begin()
     vi.stubEnv('EMAIL_SES_REGION', 'eu-west-2')
-    vi.stubEnv('EMAIL_FROM', 'Quackback <notifications@mail.platform.test>')
+    vi.stubEnv('EMAIL_FROM', 'T-Ex LLM <notifications@mail.platform.test>')
     provider.identity = pending
     zone.txt.clear()
     zone.asked.length = 0

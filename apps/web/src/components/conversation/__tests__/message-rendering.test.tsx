@@ -87,7 +87,7 @@ for (const surface of ['admin', 'widget'] as const) {
         'href',
         citation.url
       )
-      expect(container.querySelector('strong')).toHaveTextContent('Quackback Cloud')
+      expect(container.querySelector('strong')).toHaveTextContent('T-Ex LLM Cloud')
       expect(container.textContent).not.toContain('](https://')
     })
 

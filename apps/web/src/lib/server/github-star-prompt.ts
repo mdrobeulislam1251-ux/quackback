@@ -127,6 +127,6 @@ export async function logFirstBootStarLine(log: {
   if (isOnboardingComplete(getSetupState(settings?.setupState ?? null))) return
   log.info(
     { url: GITHUB_REPO_URL },
-    'thanks for running Quackback. If it is useful, a star on GitHub helps other teams find it'
+    'thanks for running T-Ex LLM. If it is useful, a star on GitHub helps other teams find it'
   )
 }

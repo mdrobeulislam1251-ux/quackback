@@ -114,7 +114,7 @@ test(
     expect(name).toContain('font-weight:700')
     expect(name).toContain('text-align:center')
     // It labels nothing: the header is text, not an image.
-    expect(mail.HTML).not.toMatch(/<img[^>]*alt="Quackback"/)
+    expect(mail.HTML).not.toMatch(/<img[^>]*alt="T-Ex LLM"/)
   }
 )
 

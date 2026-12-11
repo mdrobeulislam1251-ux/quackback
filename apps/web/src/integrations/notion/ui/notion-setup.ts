@@ -19,7 +19,7 @@ export const notionSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.notion.setup.step1',
       defaultMessage:
-        'Click <b>Connect Notion</b> to authorize Quackback with your Notion workspace.',
+        'Click <b>Connect Notion</b> to authorize T-Ex LLM with your Notion workspace.',
     },
     {
       id: 'admin.integrationProviders.notion.setup.step2',

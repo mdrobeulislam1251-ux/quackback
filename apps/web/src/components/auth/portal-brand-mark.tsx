@@ -32,7 +32,7 @@ export function PortalBrandMark({ variant = 'stack' }: PortalBrandMarkProps) {
     select: (context) =>
       (context as { settings?: { brandingData?: SettingsBrandingData } }).settings?.brandingData,
   })
-  const name = branding?.name ?? 'Quackback'
+  const name = branding?.name ?? 'T-Ex LLM'
   const wideLogo = portalWideLogoUrl(branding)
   // The square logo, as the portal header shows it. A wide logo cropped to a
   // square is unreadable, so it is used only when there is no square one.

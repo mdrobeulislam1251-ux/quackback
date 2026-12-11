@@ -81,7 +81,7 @@ export function UpdateBanner({ latestVersion, dismissedVersion }: UpdateBannerPr
               {intl.formatMessage(
                 {
                   id: 'admin.shell.updateBanner.available',
-                  defaultMessage: 'Quackback v{version} is available',
+                  defaultMessage: 'T-Ex LLM v{version} is available',
                 },
                 { version: latestVersion.version }
               )}

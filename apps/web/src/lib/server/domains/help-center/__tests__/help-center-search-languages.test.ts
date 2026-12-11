@@ -26,7 +26,7 @@ describe('help center search languages', () => {
 
   it('takes LIKE wildcards in a term literally, and drops corpus stopwords', () => {
     expect(substringPatterns(' 50%_off  a\\b ')).toEqual(['%50\\%\\_off%', '%a\\\\b%'])
-    expect(substringPatterns('Quackback รหัสผ่าน', new Set(['quackback']))).toEqual(['%รหัสผ่าน%'])
+    expect(substringPatterns('T-Ex LLM รหัสผ่าน', new Set(['quackback']))).toEqual(['%รหัสผ่าน%'])
     expect(substringPatterns('   ')).toEqual([])
   })
 })

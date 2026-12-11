@@ -164,7 +164,7 @@ export type ListPublicPostsInput = z.infer<typeof listPublicPostsSchema>
 
 /**
  * Session context a host page attaches to feedback through the widget
- * (`Quackback.metadata`). Stored on the post, so it is bounded: entries over
+ * (`T-Ex LLM.metadata`). Stored on the post, so it is bounded: entries over
  * the limits are dropped and the post is still taken, since a host page that
  * sends too much should not lose its visitor's feedback.
  */

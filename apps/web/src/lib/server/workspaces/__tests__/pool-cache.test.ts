@@ -380,7 +380,7 @@ describe('workspace pool cache', () => {
 
     const err = await cache.acquireWorkspacePool(descriptor('t1')).catch((e: unknown) => e)
     expect((err as { code?: string }).code).toBe('app_below_floor')
-    expect((err as Error).message).toMatch(/needs Quackback 999\.0\.0 or newer/)
+    expect((err as Error).message).toMatch(/needs T-Ex LLM 999\.0\.0 or newer/)
     expect((err as Error).message).toMatch(/restore a backup/)
     expect(ensureWorkspaceSchemaCurrent).not.toHaveBeenCalled()
     expect(cache.getPoolCacheStats().live).toBe(0)

@@ -478,7 +478,7 @@ function AttributeFormDialog({
               <p className="text-[11px] text-muted-foreground">
                 <FormattedMessage
                   id="admin.settings.dataFields.conversation.promptHint"
-                  defaultMessage="This is the whole prompt Quackback AI sees, so be explicit: when the value applies, when it does not, and typical customer phrasing. Example: {example}"
+                  defaultMessage="This is the whole prompt T-Ex LLM sees, so be explicit: when the value applies, when it does not, and typical customer phrasing. Example: {example}"
                   values={{
                     example: intl.formatMessage({
                       id: 'admin.settings.dataFields.conversation.promptExample',
@@ -660,7 +660,7 @@ function AttributeFormDialog({
                 })}
                 description={intl.formatMessage({
                   id: 'admin.settings.dataFields.conversation.aiDetectDescription',
-                  defaultMessage: 'Quackback AI classifies conversations it participates in.',
+                  defaultMessage: 'T-Ex LLM classifies conversations it participates in.',
                 })}
                 htmlFor="attr-ai-detect"
                 control={
@@ -702,7 +702,7 @@ function AttributeFormDialog({
                 <p className="text-[11px] text-muted-foreground">
                   <FormattedMessage
                     id="admin.settings.dataFields.conversation.testDetectionHint"
-                    defaultMessage="Paste a sample customer message to preview what Quackback AI would detect."
+                    defaultMessage="Paste a sample customer message to preview what T-Ex LLM would detect."
                   />
                 </p>
               </div>
@@ -1008,12 +1008,11 @@ export function ConversationAttributesList() {
                   : attr.detectOnClose
                     ? intl.formatMessage({
                         id: 'admin.settings.dataFields.conversation.aiClassifiesRecheck',
-                        defaultMessage:
-                          'Quackback AI classifies this attribute and re-checks on close',
+                        defaultMessage: 'T-Ex LLM classifies this attribute and re-checks on close',
                       })
                     : intl.formatMessage({
                         id: 'admin.settings.dataFields.conversation.aiClassifies',
-                        defaultMessage: 'Quackback AI classifies this attribute',
+                        defaultMessage: 'T-Ex LLM classifies this attribute',
                       })
               }
             >

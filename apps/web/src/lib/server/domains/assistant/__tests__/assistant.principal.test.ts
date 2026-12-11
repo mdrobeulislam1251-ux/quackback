@@ -54,7 +54,7 @@ describe('getAssistantPrincipal', () => {
     mockLimit.mockResolvedValue([{ id: 'principal_assistant', displayName: 'Quinn' }])
     expect(await getAssistantPrincipal()).toEqual({
       id: 'principal_assistant',
-      displayName: 'Quackback AI',
+      displayName: 'T-Ex LLM',
     })
   })
 })

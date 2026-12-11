@@ -22,7 +22,7 @@ export const discordSetup: ProviderSetup = {
     {
       id: 'admin.integrationProviders.discord.setup.step1',
       defaultMessage:
-        'Click <b>Connect Discord</b> to add the Quackback bot to your Discord server.',
+        'Click <b>Connect Discord</b> to add the T-Ex LLM bot to your Discord server.',
     },
     {
       id: 'admin.integrationProviders.discord.setup.step2',

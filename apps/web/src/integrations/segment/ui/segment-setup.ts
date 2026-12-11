@@ -14,7 +14,7 @@ export const segmentSetup: ProviderSetup = {
   summary: {
     id: 'admin.integrationProviders.segment.setup.summary',
     defaultMessage:
-      'Sync user attributes from Segment into Quackback and push segment membership back.',
+      'Sync user attributes from Segment into T-Ex LLM and push segment membership back.',
   },
   steps: [
     {

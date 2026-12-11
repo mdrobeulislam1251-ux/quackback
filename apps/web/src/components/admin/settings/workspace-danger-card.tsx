@@ -77,7 +77,7 @@ export function WorkspaceDangerCard({
             {
               id: 'admin.settings.workspace.workspaceDangerCard.deleteDescription',
               defaultMessage:
-                "Takes this workspace offline. You can restore it from your Quackback dashboard for {days} days, then it's permanently deleted.",
+                "Takes this workspace offline. You can restore it from your T-Ex LLM dashboard for {days} days, then it's permanently deleted.",
             },
             { days: RESTORE_WINDOW_DAYS }
           )}
@@ -108,7 +108,7 @@ export function WorkspaceDangerCard({
           {
             id: 'admin.settings.workspace.workspaceDangerCard.confirmDescription',
             defaultMessage:
-              "It goes offline straight away for everyone, including your portal, widget and custom domain. You can restore it from your Quackback dashboard for {days} days. After that it's permanently deleted. A paid plan won't renew.",
+              "It goes offline straight away for everyone, including your portal, widget and custom domain. You can restore it from your T-Ex LLM dashboard for {days} days. After that it's permanently deleted. A paid plan won't renew.",
           },
           { days: RESTORE_WINDOW_DAYS }
         )}

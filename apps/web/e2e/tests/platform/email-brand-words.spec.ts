@@ -22,11 +22,11 @@ test(
     }
     const summary = (await mailTo(customerEmail)).find((m) => m.Subject.startsWith('Reset your'))!
     expect(summary.Subject).toBe(`Reset your ${WORKSPACE} password`)
-    expect(summary.Subject).not.toContain('Quackback')
+    expect(summary.Subject).not.toContain('T-Ex LLM')
 
     const mail = await getMail(summary.ID)
     // The header logo is labelled with the workspace name too.
-    expect(mail.HTML).not.toMatch(/<img[^>]*alt="Quackback"/)
+    expect(mail.HTML).not.toMatch(/<img[^>]*alt="T-Ex LLM"/)
     expect(colourSchemeMetas(mail.HTML)).toEqual({
       'color-scheme': 'light',
       'supported-color-schemes': 'light',

@@ -165,7 +165,7 @@ function GeneralSettingsPage() {
         })}
         description={intl.formatMessage({
           id: 'admin.settings.workspace.general.chooseTheQuackbackModules',
-          defaultMessage: 'Choose the Quackback modules available to your team and customers.',
+          defaultMessage: 'Choose the T-Ex LLM modules available to your team and customers.',
         })}
       >
         <SettingRows>

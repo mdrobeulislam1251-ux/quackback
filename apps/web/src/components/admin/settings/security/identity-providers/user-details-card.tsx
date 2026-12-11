@@ -93,13 +93,13 @@ export function UserDetailsCard({ provider }: { provider: IdentityProvider }) {
             ? intl.formatMessage(
                 {
                   id: 'admin.settings.workspace.userDetailsCard.description',
-                  defaultMessage: 'What Quackback takes from {provider} for each person.',
+                  defaultMessage: 'What T-Ex LLM takes from {provider} for each person.',
                 },
                 { provider: label }
               )
             : intl.formatMessage({
                 id: 'admin.settings.workspace.userDetailsCard.descriptionGeneric',
-                defaultMessage: 'What Quackback takes from your provider for each person.',
+                defaultMessage: 'What T-Ex LLM takes from your provider for each person.',
               })
         }
         contentClassName="space-y-4"
@@ -514,7 +514,7 @@ function ProfileEditor({
               ? intl.formatMessage({
                   id: 'admin.settings.workspace.userDetailsCard.syncOn',
                   defaultMessage:
-                    'Keeps profiles in step with your provider. Names or pictures someone changed in Quackback are kept.',
+                    'Keeps profiles in step with your provider. Names or pictures someone changed in T-Ex LLM are kept.',
                 })
               : intl.formatMessage({
                   id: 'admin.settings.workspace.userDetailsCard.syncOff',

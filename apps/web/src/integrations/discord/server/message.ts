@@ -328,6 +328,6 @@ export function buildDiscordMessage(
     }
 
     default:
-      return { content: `Quackback event: ${(event as EventData).type}` }
+      return { content: `T-Ex LLM event: ${(event as EventData).type}` }
   }
 }

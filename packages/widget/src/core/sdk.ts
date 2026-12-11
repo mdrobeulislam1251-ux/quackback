@@ -690,9 +690,9 @@ export function createSDK(): SDK {
     switch (cmd) {
       case 'init': {
         const next = { ...(a as InitOptions) }
-        if (!next.instanceUrl) throw new Error('Quackback: init requires { instanceUrl }')
+        if (!next.instanceUrl) throw new Error('T-Ex LLM: init requires { instanceUrl }')
         if (!isSafeHttpUrl(next.instanceUrl))
-          throw new Error('Quackback: instanceUrl must be an http(s) URL')
+          throw new Error('T-Ex LLM: instanceUrl must be an http(s) URL')
         // Validate before destroy so a bad re-init leaves the working instance intact.
         if (config) dispatch('destroy')
         config = next

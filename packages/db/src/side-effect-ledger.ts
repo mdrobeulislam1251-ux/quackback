@@ -308,7 +308,7 @@ export const SIDE_EFFECT_LEDGER: readonly LedgerRegistration[] = [
     column: schema.assistantWebsites.lastSyncedAt,
     policy: 'preserve',
     reason:
-      'When a Quackback AI website was last re-read. The weekly sweep queues a website whose stamp is a week old or NULL, and the run only re-reads public pages (idempotent GETs, nothing sent to a person). An older value after a restore makes that re-read come sooner, which is harmless; clearing it would queue every website at once and spread the stagger it keeps.',
+      'When a T-Ex LLM AI website was last re-read. The weekly sweep queues a website whose stamp is a week old or NULL, and the run only re-reads public pages (idempotent GETs, nothing sent to a person). An older value after a restore makes that re-read come sooner, which is harmless; clearing it would queue every website at once and spread the stagger it keeps.',
   },
 ]
 
